@@ -144,8 +144,16 @@ export interface WeeklyReport {
   generatedAt: string;
 }
 
-/** Loopback addresses — every row the live table has ever held. */
-const LOOPBACK = ["127.0.0.1", "::1", "::ffff:127.0.0.1"];
+/**
+ * A recorded address that is not a visitor, in every spelling the column can
+ * hold: the proxy the request came through (`127.0.0.1`, `::1`, an IPv4-mapped
+ * form) *and* the prefixes the FRE-369 privacy floor writes instead of them
+ * (`127.0.0.0`, all-zero IPv6). Whole `127/8` because truncation keeps the first
+ * three octets, so `127.0.53.1` and `127.0.53.0` are the same non-visitor.
+ */
+const LOOPBACK_SQL = `(ip_address LIKE '127.%'
+     OR ip_address LIKE '::ffff:127.%'
+     OR ip_address IN ('::1', '0:0:0:0:0:0:0:1', '0:0:0:0:0:0:0:0'))`;
 
 /** SQLite's `datetime()` string, UTC: `YYYY-MM-DD HH:MM:SS`. */
 export function sqlTime(date: Date): string {
@@ -320,7 +328,6 @@ export async function readTraffic(
 ): Promise<WindowTraffic> {
   const { analytics } = conns;
   const { start, end } = window;
-  const placeholders = LOOPBACK.map(() => "?").join(", ");
 
   const analyticsRows = await countInWindow(
     analytics,
@@ -351,8 +358,8 @@ export async function readTraffic(
     `SELECT COUNT(*) AS n FROM VisitorAnalytics
      WHERE created_at >= ? AND created_at < ?
      AND host IS NOT NULL
-     AND ip_address IN (${placeholders})`,
-    [start, end, ...LOOPBACK]
+     AND ${LOOPBACK_SQL}`,
+    [start, end]
   );
 
   const downloadRows = await scalar(
@@ -595,7 +602,9 @@ export function renderWeeklyMarkdown(report: WeeklyReport): string {
         `(127.0.0.1 / ::1) — the writers then recorded the direct peer, not the visitor. ` +
         `They are excluded from every host-scoped stage above (visits, and the download ` +
         `click/served split), and "unique visitors" over them still collapses to one host. ` +
-        `Rows recorded since carry the real client address and the site they addressed.`
+        `Rows recorded since carry the site they addressed and the visitor's address ` +
+        `truncated to a prefix (/24, or /56 for IPv6 — the FRE-369 privacy floor), so ` +
+        `"unique visitors" counts networks, not machines.`
     );
   }
 
@@ -603,8 +612,8 @@ export function renderWeeklyMarkdown(report: WeeklyReport): string {
     lines.push(
       `- **${traffic.hostLoopbackRows} rows recorded since the instrumentation still carry a ` +
         `loopback address** — the forwarded-header fix is not taking effect in production ` +
-        `(or the proxy is not setting \`x-forwarded-for\`). Do not trust per-channel reach ` +
-        `until this is zero.`
+        `(no \`cf-connecting-ip\`, and no usable \`x-forwarded-for\` hop). Do not trust ` +
+        `per-channel reach until this is zero.`
     );
   }
 

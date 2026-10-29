@@ -85,7 +85,9 @@ const row = (
   method: "GET",
   referrer: null,
   user_agent: "Mozilla/5.0 (Macintosh)",
-  ip_address: "203.0.113.9",
+  // What the writers store since the FRE-369 privacy floor: a /24 (or /56 for
+  // IPv6), never the address itself.
+  ip_address: "203.0.113.0",
   country: "GB",
   device_type: "desktop",
   browser: "safari",
@@ -227,8 +229,9 @@ describe("readFunnel", () => {
 
 describe("readTraffic", () => {
   it("separates legacy rows, live loopback and automation from clean traffic", async () => {
-    // Post-instrumentation rows: host set. One of them still loopback — the
-    // shape the report must flag as "the fix is not live".
+    // Post-instrumentation rows: host set. Two of them still loopback — in the
+    // truncated shapes the privacy floor writes — which is the shape the report
+    // must flag as "the fix is not live".
     insertAnalytics({
       path: NOOK_DOWNLOAD_PATH,
       stage: "click",
@@ -237,8 +240,13 @@ describe("readTraffic", () => {
     insertAnalytics({
       path: NOOK_DOWNLOAD_PATH,
       stage: "served",
-      ip_address: "127.0.0.1",
+      ip_address: "127.0.0.0",
       user_agent: "The Nook/0.13.4 Sparkle/2.9.6",
+      created_at: THIS_WEEK
+    });
+    insertAnalytics({
+      path: "/",
+      ip_address: "0:0:0:0:0:0:0:0",
       created_at: THIS_WEEK
     });
     insertAnalytics({ path: "/", created_at: THIS_WEEK });
@@ -263,10 +271,10 @@ describe("readTraffic", () => {
     const traffic = await readTraffic(conns, windowsFor(NOW, 7).current);
 
     expect(traffic).toEqual({
-      analyticsRows: 5,
-      hostRows: 3,
+      analyticsRows: 6,
+      hostRows: 4,
       legacyRows: 2,
-      hostLoopbackRows: 1,
+      hostLoopbackRows: 2,
       downloadRows: 3,
       downloadClickRows: 1,
       downloadServedRows: 1,
@@ -482,13 +490,16 @@ describe("getWeeklyReport / renderWeeklyMarkdown", () => {
   });
 
   it("flags loopback only when rows recorded since the instrumentation carry it", async () => {
+    // Both spellings a live writer can produce: the raw proxy address, and the
+    // /24 the privacy floor stores instead of it.
     insertAnalytics({ path: "/", ip_address: "127.0.0.1", created_at: THIS_WEEK });
+    insertAnalytics({ path: "/", ip_address: "127.0.53.0", created_at: THIS_WEEK });
 
     const report = await getWeeklyReport(conns, { now: NOW, days: 7 });
     const markdown = renderWeeklyMarkdown(report);
 
     expect(markdown).toContain(
-      "1 rows recorded since the instrumentation still carry a loopback address"
+      "2 rows recorded since the instrumentation still carry a loopback address"
     );
   });
 
