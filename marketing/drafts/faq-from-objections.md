@@ -60,8 +60,9 @@ a count of people who asked. I have not put a percentage on anything.
 
 ### What changed since the last register (FRE-204)
 
-- The live page already has six entries; this draft **keeps four, rewrites two, and proposes three
-  new ones** (E1, E2, E4). It does not re-ask the six questions as if they were new.
+- The live page already has six entries; this draft **keeps two** (notch, macOS 14.2), **rewrites
+  three** (permissions, battery, offline), **withdraws one** (privacy), and **proposes three new
+  ones** (E1, E2, E4). It does not re-ask the six questions as if they were new.
 - The privacy answer is not merely unverified — it is **false at the current build**. It must come
   down in the same edit, not wait for a nicer replacement.
 - Cursor is now a supported agent row (`AgentRegistry.swift:524`), so "does it work with Cursor?"
@@ -126,10 +127,9 @@ check.
 
 > **The app itself runs unprivileged.** Fan control and charge limiting go through a small helper
 > that macOS requires to run as root for hardware access; the app installs it on first use and you
-> approve it once with your password.
->
-> **For each agent, it adds one entry — a hook or a plugin — inside that agent's own config
-> directory.** It does not write outside that directory, and it only touches the records it created:
+> approve it once with your password. For each agent, it adds one entry — a hook or a plugin —
+> inside that agent's own config directory. It does not write outside that directory, and it only
+> touches the records it created:
 > a hook entry you added yourself in the same file survives install and uninstall. Uninstall removes
 > exactly what it wrote, with no leftover links or orphaned files.
 
