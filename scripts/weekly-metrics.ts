@@ -2,6 +2,7 @@ import { createClient } from "@libsql/client/web";
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import {
+  ensureAnalyticsSchema,
   getWeeklyReport,
   renderWeeklyMarkdown,
   type Connections
@@ -123,6 +124,11 @@ async function main(): Promise<void> {
     nook: connect(requiredEnv("NOOK_DB_URL"), requiredEnv("NOOK_DB_TOKEN"))
   };
 
+  // The app migrates the table on boot, but this job must not depend on a
+  // deploy having happened: add any missing post-hoc columns (stage, host)
+  // through the same idempotent bootstrap path first.
+  await ensureAnalyticsSchema(connections.analytics);
+
   const report = await getWeeklyReport(connections, {
     days: options.days,
     now: options.now
@@ -141,8 +147,8 @@ async function main(): Promise<void> {
   console.log(
     `wrote ${options.out}\n` +
       `window ${report.window.start} → ${report.window.end}\n` +
-      `visit ${f.visit}, download ${f.download}, trial ${f.trial}, ` +
-      `checkout ${f.checkout}, purchase ${f.purchase}, activation ${f.activation}\n` +
+      `visit ${f.visit}, download click ${f.downloadClick}, DMG served ${f.dmgServed}, ` +
+      `trial ${f.trial}, checkout ${f.checkout}, purchase ${f.purchase}, activation ${f.activation}\n` +
       `mover: ${report.mover ? `${report.mover.label} ${report.mover.before} → ${report.mover.now}` : "none"}`
   );
 }
