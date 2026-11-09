@@ -26,6 +26,7 @@ import { A } from "@solidjs/router";
 import { PageHead } from "~/components/PageHead";
 import { EdgeCacheHeaders } from "~/components/EdgeCacheHeaders";
 import SubdomainHeader from "~/components/SubdomainHeader";
+import { SUPPORT_EMAIL } from "./content";
 
 export default function NessaTermsOfUse() {
   return (
@@ -38,7 +39,7 @@ export default function NessaTermsOfUse() {
       <SubdomainHeader />
       <div class="min-h-screen px-[8vw] py-[10vh]">
         <div class="py-4 text-xl">Nessa&apos;s Terms of Use</div>
-        <div class="py-2">Last Updated: November 7, 2026</div>
+        <div class="py-2">Last Updated: November 9, 2026</div>
         <div class="py-2">
           Welcome to Nessa (&apos;We&apos;, &apos;Us&apos;, &apos;Our&apos;).
           These terms of use govern your access to and use of the Nessa app and
@@ -434,8 +435,15 @@ export default function NessaTermsOfUse() {
               questions or comments about these terms, want to report content,
               or need help with a subscription, you can contact us{" "}
               <A href="/contact" class="text-blue hover-underline-animation">
-                here
-              </A>
+                through the contact form
+              </A>{" "}
+              or email{" "}
+              <a
+                href={`mailto:${SUPPORT_EMAIL}`}
+                class="text-blue hover-underline-animation"
+              >
+                {SUPPORT_EMAIL}
+              </a>
               .
             </div>
           </div>
