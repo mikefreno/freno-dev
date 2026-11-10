@@ -106,6 +106,28 @@ exactly as it is today.
   to GitHub `master`; land it in Gitea and let it mirror.
 - **A merge that is only a Gitea merge** is not live until the mirror runs. Check
   `scripts/verify-deploy.sh` before calling a site change published.
+- **The first mirrored deploy switches on a cron that deletes production
+  rows.** `vercel.json` carries two crons. `/api/the-nook/lifecycle`
+  (13:00 UTC) is already on the tree Vercel builds today, so it runs.
+  `/api/analytics-retention` (12:00 UTC, added in `1d9287a`, FRE-369) is
+  only on Gitea master: the first deploy that follows the mirror starts
+  calling it, and the next 12:00 UTC runs
+  `DELETE FROM VisitorAnalytics WHERE created_at < datetime('now','-365 days')`
+  against the production database. Not staged, not reversible — whatever is
+  older than the window
+  is gone the first time it fires. The window is
+  `ANALYTICS_RETENTION_DAYS`, and unset, non-positive, or over 730 each
+  resolve to the 365-day default (`src/server/analytics-retention.ts`).
+  365 is the conservative end — picked so that switching the schedule on is
+  not itself a data-loss event — but conservative still means *over a year
+  old gets deleted*. Set the window in Vercel **before** the first mirrored
+  deploy if 365 is not what you want. The cron call is authorized with
+  `Authorization: Bearer <ANALYTICS_RETENTION_SECRET ?? CRON_SECRET>`
+  (`src/routes/api/analytics-retention.ts`), and the endpoint fails closed:
+  with no secret configured every call is a 401, so a missing secret is a
+  table that quietly stops being pruned, never an unauthenticated bulk
+  delete. Vercel supplies `CRON_SECRET` to its own crons and production
+  already runs the 13:00 job, so assume the secret is there and it runs.
 - **The FRE-371 fix's actual exploitability in production** depends on how the
   edge sets `x-forwarded-for`/`cf-connecting-ip`. That is measured and gated by
   the Security Engineer, not assumed here.
@@ -114,6 +136,15 @@ exactly as it is today.
 
     scripts/verify-deploy.sh
 
-It is read-only and needs no credentials. It checks both remotes' master SHA,
-the live Nook/Nessa copy, and (when the commit is present locally) that
-`2fd2a4a` is an ancestor of the deployed commit.
+It is read-only and needs no credentials — that is what makes it safe to run
+from an agent run as well as by the operator, and it is why the checks stay
+read-only. It checks both remotes' master SHA, that `https://freno.me/`
+answers a direct 200, the live Nook/Nessa copy, and (when the commit is
+present locally) that `2fd2a4a` is an ancestor of the deployed commit.
+
+The root probe is there because every other check can stay green while the
+root deploy is broken. It is status-only, and it deliberately does not probe
+`https://freno.me/terms`: `SITEMAP_ROUTES.main` in
+`src/lib/sitemap-routes.ts` has no `/terms` — Terms of Use is a Nessa
+surface (`nessa.freno.me/terms`), so a 404 on the root domain's `/terms` is
+the design, not a defect.
