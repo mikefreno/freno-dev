@@ -124,6 +124,21 @@ describe("remote marketing reflects the supported setup (NOOK-1038)", () => {
     expect(demos).toContain("Remote setup preview: a discovered OrbStack VM");
   });
 
+  it("anchors the setup cursor to the card that owns Set up, not the demo column", () => {
+    // FRE-1992 review: FakeCursor positions itself with percentages of its nearest
+    // positioned ancestor. In RemoteHostDemo that used to be the demo column, so
+    // inserting the VM card above the gpu-rig card left the cursor ~138px above the
+    // pill it is meant to click. It must stay inside the card that owns the button.
+    const demos = copyOf("src/components/nook/MoreDemos.tsx");
+    const demo = demos.slice(demos.indexOf("export function RemoteHostDemo"));
+    expect(demo).not.toBe("");
+    const card = /<ModuleCard class="relative">([\s\S]*?)<\/ModuleCard>/.exec(demo)?.[1];
+    expect(card).toBeDefined();
+    expect(card).toContain("gpu-rig");
+    expect(card).toContain("Set up");
+    expect(card).toContain("<FakeCursor");
+  });
+
   it("keeps the phone's read-only VM list out of the landing copy (NOOK-1051)", () => {
     for (const file of AUDITED) {
       for (const line of copyOf(file).split("\n")) {

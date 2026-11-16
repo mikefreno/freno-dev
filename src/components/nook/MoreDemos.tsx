@@ -218,7 +218,7 @@ export function RemoteHostDemo() {
       />
 
       {/* the host's card in Settings ▸ Agents ▸ Remote hosts */}
-      <ModuleCard>
+      <ModuleCard class="relative">
         <div class="space-y-2 text-left">
           <div class="flex items-center gap-2.5">
             <div class="min-w-0 flex-1">
@@ -260,6 +260,17 @@ export function RemoteHostDemo() {
             {working() ? SETUP_STEPS[step()] : " "}
           </p>
         </div>
+        {/*
+          The cursor is anchored to this card, not to the demo column: it points at
+          this card's Set up pill, and a percentage offset of the column drifts the
+          moment anything is inserted above it (the VM pair this section added above
+          put the pill ~164px lower than a column-anchored 16% did). Anchored here,
+          the offsets below are fractions of this card's own box.
+        */}
+        <FakeCursor
+          phase={pressed() ? "press" : step() === -1 ? "idle" : "live"}
+          at={{ x: 88, y: 30 }}
+        />
       </ModuleCard>
 
       {/* The host name stays visible in the session badge. */}
@@ -280,10 +291,6 @@ export function RemoteHostDemo() {
           age="now"
         />
       </div>
-      <FakeCursor
-        phase={pressed() ? "press" : step() === -1 ? "idle" : "live"}
-        at={{ x: 88, y: 16 }}
-      />
     </div>
   );
 }
