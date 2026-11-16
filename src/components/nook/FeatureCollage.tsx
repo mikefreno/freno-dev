@@ -112,12 +112,12 @@ function RemoteMock() {
         age="4m"
       />
       <SessionRowMock
-        title="trainer · fp16"
-        prompt="benchmark fp16"
+        title="ci · linux"
+        prompt="run the linux suite"
         state="Done · replied 1m ago"
         status="ready"
         agent={CODEX}
-        host="gpu-rig"
+        host="ci-linux"
         age="12m"
       />
     </div>
@@ -261,11 +261,11 @@ export default function FeatureCollage() {
 
           <CollageCell
             kicker="Remote"
-            title="Agents on other machines"
-            body="One-click setup for Tailscale and authorized known hosts. Remote sessions appear in the island with the host name beside the agent."
+            title="Agents on other machines and in VMs"
+            body="One-click setup for Tailscale and authorized known hosts. VMs on this Mac appear on their own, found from the hypervisor. Remote sessions appear in the island with the host name beside the agent."
           >
             <InkStage class="w-full">
-              <div class="w-full min-w-0 px-3" role="img" aria-label="Remote agent sessions on build-box and gpu-rig">
+              <div class="w-full min-w-0 px-3" role="img" aria-label="Remote agent sessions on build-box and ci-linux, a VM found on this Mac">
                 <RemoteMock />
               </div>
             </InkStage>
