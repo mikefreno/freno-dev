@@ -583,12 +583,15 @@ export default function FeatureBreakdowns() {
       <BreakdownSection
         kicker="Remote"
         title="Set up remote agents in one click"
-        body="Choose a Tailscale peer or an authorized host from your SSH config and click Set up. The Nook installs its integrations and checks that the host can reach your Mac."
+        body="Choose a Tailscale peer or an authorized host from your SSH config and click Set up. VMs running on this Mac show up on their own — the hypervisor names them, not your SSH config or the tailnet. The Nook installs its integrations and checks that the host can reach your Mac."
         bullets={[
           "Local and remote sessions in the same island, labelled by host",
+          "VMs on this Mac appear in the Remote Hosts list on their own, found from the hypervisor rather than your SSH config or the tailnet",
+          "A guest with Remote Login off still mirrors over Parallels, Tart, Lima, OrbStack or Multipass",
+          "UTM, VMware Fusion and VirtualBox guests connect over SSH, so Remote Login is still required there",
+          "VM sessions are ordinary rows, labelled by the machine they run on — click one to bring its VM window and terminal forward",
           "Remote integrations follow the agents installed on this Mac",
-          "Direct connections over Tailscale, or an SSH tunnel for other hosts",
-          "Uses the host\'s existing SSH authorization"
+          "Direct connections over Tailscale, or an SSH tunnel for other hosts"
         ]}
         reversed
       >

@@ -5,12 +5,13 @@ artifact invents its own framing, fix the artifact or fix this file — never bo
 silently diverging.
 
 **Reconciled 2026-10-29**, and again **2026-11-03** for the FRE-997 count
-correction, against the CTO's verdicts ([FRE-315], [FRE-322], [FRE-354],
-[FRE-997]), the Chief of Staff's price decision (2026-10-29 04:01), the Plan B
-launch route ([FRE-346] → [FRE-203] `plan-b`), and `The-Nook` master (app floor is
-**14.2**, not 14.0 — `freno-dev` `881190d`, site merge `134f41e`). The previous
-version of this file named an upstream `the-nook/docs/marketing-strategy.md` that
-no longer exists; the verdicts below are the source of truth it was pointing at.
+correction, and **2026-11-16** for the 0.17.0 VM remote-host row ([FRE-1992]),
+against the CTO's verdicts ([FRE-315], [FRE-322], [FRE-354], [FRE-997]), the
+Chief of Staff's price decision (2026-10-29 04:01), the Plan B launch route
+([FRE-346] → [FRE-203] `plan-b`), and `The-Nook` master (app floor is **14.2**,
+not 14.0 — `freno-dev` `881190d`, site merge `134f41e`). The previous version of
+this file named an upstream `the-nook/docs/marketing-strategy.md` that no longer
+exists; the verdicts below are the source of truth it was pointing at.
 
 [FRE-315]: https://paperclip.freno.me/FRE/issues/FRE-315
 [FRE-322]: https://paperclip.freno.me/FRE/issues/FRE-322
@@ -19,6 +20,7 @@ no longer exists; the verdicts below are the source of truth it was pointing at.
 [FRE-346]: https://paperclip.freno.me/FRE/issues/FRE-346
 [FRE-203]: https://paperclip.freno.me/FRE/issues/FRE-203
 [FRE-997]: https://paperclip.freno.me/FRE/issues/FRE-997
+[FRE-1992]: https://paperclip.freno.me/FRE/issues/FRE-1992
 
 ## The sentence
 
@@ -123,6 +125,17 @@ probe. A host that still needs SSH authorization is a separate case, not a reaso
 to deny the working one-click flow. `marketing/drafts/remote-ssh/` retains the old
 unqualified wording and records this revised decision.
 
+[gpt-6.1-sol] **NOOK-1079 / FRE-1992:** 0.17.0 shipped the third discovery
+source, so the Remote cards name it beside SSH and Tailscale: a VM on this Mac is
+reported by its hypervisor (`RemoteHostDiscovery.Source.vm`, `VMGuest` /
+`VMCatalog`) and appears in the Remote Hosts list on its own. The no-SSH claim is
+scoped to the five hypervisors whose own guest exec mirrors the guest —
+**Parallels, Tart, Lima, OrbStack and Multipass**
+(`VMGuest.Hypervisor.runsCommandsInGuest`, `VMGuestAccess`). UTM, VMware Fusion and
+VirtualBox are dialled over ssh by address, so Remote Login is still required
+there. Never widen this to “any VM” or “no SSH needed”, and do not claim the
+phone's read-only VM session list (NOOK-1051 was still in review, not shipped).
+
 ### 5. Humans hold every account
 
 No agent authenticates, posts, upvotes, or DMs. No sock puppets, no self-mention
@@ -143,6 +156,7 @@ Each row names the evidence, not a feeling. Re-read the verdict before using a r
 | Agent coverage numbers ("eighteen agents", "18 agents") | **Publishable at 18** | [FRE-997]: the /agents table now lists every row of `AgentSpec.all` and `agents.test.ts` asserts equality with the 18-name registry in registry order, so the landing bullet, the marquee chip and the /agents copy say 18. No other number is publishable. |
 | macOS 14.2 or later | **Publishable fact** | The app cannot start below 14.2 (`freno-dev` `881190d`, site `134f41e`). "macOS 14+" is false and was fixed on the site. |
 | One-click remote setup for Tailscale and authorized known hosts | **Approved by Mike — NOOK-1038** | [gpt-6.1-sol] Restores the scoped flow: host discovery, `RemoteHostsController.setUp`, `RemoteMirror.apply`, and host-labelled sessions. Supersedes the blanket FRE-323 hold, not the requirement for SSH authorization. |
+| VMs on this Mac are remote hosts; a guest with Remote Login off still mirrors over Parallels, Tart, Lima, OrbStack or Multipass | **Publishable — shipped in 0.17.0** | [FRE-1992] / NOOK-1079. `RemoteHostDiscovery.Source.vm` and `VMGuest.discoveredHost` (found from `VMCatalog`, not `~/.ssh/config` or the tailnet); `VMGuest.Hypervisor.runsCommandsInGuest` is true only for Parallels, Tart, Lima, OrbStack and Multipass, and `VMGuestAccess` mirrors through that guest exec; `VMJump` brings the guest's window and terminal forward. VM sessions are ordinary island rows labelled by host. UTM, VMware Fusion and VirtualBox connect over ssh by address, so Remote Login is required there — never “any VM” or “no SSH needed”. |
 | "Nothing leaves your Mac", "no telemetry", "local-only", "no account" | **False today — banned** | Sentry unconditional, licence check with hardware fingerprint ([FRE-322] §2.4). |
 | Approvals from the iPhone or Apple Watch | **No verdict — not a launch claim** | The companion is a TestFlight beta ([FRE-354]); the approval-from-phone claim has no CTO verdict and stays out of launch copy. |
 

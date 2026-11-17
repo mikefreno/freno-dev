@@ -183,9 +183,42 @@ export function RemoteHostDemo() {
         : { color: "rgba(255,255,255,0.35)", label: "Not set up" };
 
   return (
-    <div class="relative mx-auto w-full max-w-[360px] space-y-3" role="img" aria-label="One-click remote setup preview for an authorized Tailscale host">
-      {/* the host's card in Settings ▸ Agents ▸ Remote hosts */}
+    <div class="relative mx-auto w-full max-w-[360px] space-y-3" role="img" aria-label="Remote setup preview: a discovered OrbStack VM already Live, and one-click setup for an authorized Tailscale host">
+      {/* A guest the hypervisor reported: no SSH config stanza, no tailnet, already Live. */}
       <ModuleCard>
+        <div class="space-y-2 text-left">
+          <div class="flex items-center gap-2.5">
+            <div class="min-w-0 flex-1">
+              <p class="text-[13px] font-semibold text-white">ci-linux</p>
+              <p class="truncate text-[11px] text-white/45">OrbStack VM · linux</p>
+            </div>
+            <span class="flex items-center gap-1.5 text-[10.5px] font-medium text-white/85">
+              <span
+                class="h-[7px] w-[7px] rounded-full"
+                style={{ background: STATUS.ready }}
+              />
+              Live
+            </span>
+            <Glyph name="refresh" size={11} class="text-white/50" />
+            <span class="rounded-md bg-white/10 px-2 py-1 text-[11px] font-semibold text-[#ff6961]">
+              Remove
+            </span>
+          </div>
+        </div>
+      </ModuleCard>
+
+      <SessionRowMock
+        title="ci · lint"
+        prompt="run the linux suite"
+        state="Running swift test…"
+        status="running"
+        agent={CODEX}
+        host="ci-linux"
+        age="now"
+      />
+
+      {/* the host's card in Settings ▸ Agents ▸ Remote hosts */}
+      <ModuleCard class="relative">
         <div class="space-y-2 text-left">
           <div class="flex items-center gap-2.5">
             <div class="min-w-0 flex-1">
@@ -227,6 +260,17 @@ export function RemoteHostDemo() {
             {working() ? SETUP_STEPS[step()] : " "}
           </p>
         </div>
+        {/*
+          The cursor is anchored to this card, not to the demo column: it points at
+          this card's Set up pill, and a percentage offset of the column drifts the
+          moment anything is inserted above it (the VM pair this section added above
+          put the pill ~164px lower than a column-anchored 16% did). Anchored here,
+          the offsets below are fractions of this card's own box.
+        */}
+        <FakeCursor
+          phase={pressed() ? "press" : step() === -1 ? "idle" : "live"}
+          at={{ x: 88, y: 30 }}
+        />
       </ModuleCard>
 
       {/* The host name stays visible in the session badge. */}
@@ -247,10 +291,6 @@ export function RemoteHostDemo() {
           age="now"
         />
       </div>
-      <FakeCursor
-        phase={pressed() ? "press" : step() === -1 ? "idle" : "live"}
-        at={{ x: 88, y: 16 }}
-      />
     </div>
   );
 }
