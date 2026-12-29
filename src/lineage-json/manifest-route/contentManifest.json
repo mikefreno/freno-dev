@@ -15,17 +15,17 @@
   },
   "conditions-route": {
     "conditions": "2026-10-13",
-    "debilitations": "2026-07-05",
+    "debilitations": "2026-10-08",
     "sanityDebuffs": "2026-07-05"
   },
   "dungeon-route": {
-    "dungeons": "2026-07-05",
+    "dungeons": "2026-10-07",
     "specialEncounters": "2026-12-28"
   },
   "enemy-route": {
-    "bosses": "2026-07-05",
-    "enemy": "2026-07-05",
-    "enemyAttacks": "2026-07-05"
+    "bosses": "2026-10-30",
+    "enemy": "2026-10-30",
+    "enemyAttacks": "2026-12-28"
   },
   "item-route": {
     "arrows": "2026-10-13",
@@ -35,9 +35,9 @@
     "foci": "2026-10-13",
     "hats": "2026-10-13",
     "helmets": "2026-10-13",
-    "ingredients": "2026-07-05",
-    "junk": "2026-10-15",
-    "melee": "2026-10-13",
+    "ingredients": "2026-10-30",
+    "junk": "2026-10-30",
+    "melee": "2026-10-30",
     "poison": "2026-10-13",
     "potions": "2026-07-05",
     "robes": "2026-10-13",
@@ -49,7 +49,7 @@
     "suffix": "2026-07-05"
   },
   "misc-route": {
-    "activities": "2026-07-05",
+    "activities": "2026-07-09",
     "healthOptions": "2026-07-05",
     "investments": "2026-07-05",
     "jobs": "2026-07-05",
@@ -59,8 +59,8 @@
     "pvpRewards": "2026-07-05"
   },
   "quest-event-route": {
-    "questTemplates": "2026-07-05",
+    "questTemplates": "2026-07-09",
     "childhoodEvents": "2026-07-05",
-    "overworldEvents": "2026-07-05"
+    "overworldEvents": "2026-07-09"
   }
 }
