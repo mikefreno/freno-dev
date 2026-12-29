@@ -2,6 +2,8 @@
 
 [gpt-6.1-sol] **NOOK-1038:** Mike approved restoring the remote-agent cards and corrected the old blanket restriction. One-click setup works for **Tailscale and authorized known hosts**. The current page describes that scope; this file preserves the old unqualified wording for reference, not for verbatim reuse.
 
+[gpt-6.1-sol] **NOOK-1079 / FRE-1992:** the page now also names virtual machines, the third discovery source 0.17.0 shipped. A VM on this Mac appears in the Remote Hosts list on its own (`RemoteHostDiscovery.Source.vm`, `VMGuest`, found from `VMCatalog` rather than `~/.ssh/config` or the tailnet), and a guest with Remote Login off still mirrors over **Parallels, Tart, Lima, OrbStack and Multipass**, whose CLIs run commands in the guest (`VMGuestAccess`). UTM, VMware Fusion and VirtualBox are dialled over ssh by address, so Remote Login is still required there; “any VM” and “no SSH needed” stay banned. VM sessions are ordinary island rows labelled by host, and clicking one brings its VM window and terminal forward (`VMJump`). The phone's read-only VM session list (NOOK-1051) had not shipped and is not claimed.
+
 [gpt-6.1-sol] The earlier FRE-323 removal treated SSH authorization needed by a new host as though it prevented one-click setup for hosts already authorized. Current evidence is `RemoteHostCatalog.discover`, `RemoteHostsController.setUp`, `RemoteMirror.apply`, and the existing `RemoteHostsControllerLiveTests.setUpLeavesItLive` test. No new live-host test run is claimed by this website change.
 
 ## What was removed
