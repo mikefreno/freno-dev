@@ -55,6 +55,25 @@ import questTemplates from "~/lineage-json/quest-event-route/questTemplates.json
 import childhoodEvents from "~/lineage-json/quest-event-route/childhoodEvents.json";
 import overworldEvents from "~/lineage-json/quest-event-route/overworldEvents.json";
 
+import contentManifest from "~/lineage-json/manifest-route/contentManifest.json";
+
+/**
+ * Per-file content versions (LINE-83).
+ *
+ * `contentManifest.json` is synced out of the app bundle alongside the data
+ * files themselves (`json-sync.ts`), so the date it records for a file is the
+ * date of exactly the copy served here. The client (`JSONServiceStore` ->
+ * `utility/contentVersioning.ts`) applies a server copy only when the reported
+ * version is strictly newer than the version it has cached and at least as new
+ * as the version baked into its own bundle. Reporting the manifest verbatim is
+ * therefore both honest and sufficient:
+ *   - an older install (bundle date < synced date) takes the update;
+ *   - a current install (same date) keeps its identical bundled copy;
+ *   - a newer install never has its bundle clobbered by this server.
+ * Never hand-edit these dates: re-run the sync instead.
+ */
+const versions = contentManifest;
+
 export const lineageJsonServiceRouter = createTRPCRouter({
   attacks: publicProcedure.query(() => {
     return {
@@ -68,7 +87,8 @@ export const lineageJsonServiceRouter = createTRPCRouter({
       rangerSpells,
       paladinBooks,
       paladinSpells,
-      summons
+      summons,
+      versions: versions["attack-route"]
     };
   }),
 
@@ -77,7 +97,8 @@ export const lineageJsonServiceRouter = createTRPCRouter({
       ok: true,
       conditions,
       debilitations,
-      sanityDebuffs
+      sanityDebuffs,
+      versions: versions["conditions-route"]
     };
   }),
 
@@ -85,7 +106,8 @@ export const lineageJsonServiceRouter = createTRPCRouter({
     return {
       ok: true,
       dungeons,
-      specialEncounters
+      specialEncounters,
+      versions: versions["dungeon-route"]
     };
   }),
 
@@ -94,7 +116,13 @@ export const lineageJsonServiceRouter = createTRPCRouter({
       ok: true,
       bosses,
       enemies,
-      enemyAttacks
+      // The client keys enemy data by its file name (`enemy`), not by the
+      // plural this route has always used; without this key it silently kept
+      // the bundled copy and never took the server override (e.g. the LINE-82
+      // enemy drops). `enemies` is kept so existing consumers are unaffected.
+      enemy: enemies,
+      enemyAttacks,
+      versions: versions["enemy-route"]
     };
   }),
 
@@ -119,7 +147,8 @@ export const lineageJsonServiceRouter = createTRPCRouter({
       prefix,
       potions,
       poison,
-      staves
+      staves,
+      versions: versions["item-route"]
     };
   }),
 
@@ -133,7 +162,8 @@ export const lineageJsonServiceRouter = createTRPCRouter({
       otherOptions,
       healthOptions,
       sanityOptions,
-      pvpRewards
+      pvpRewards,
+      versions: versions["misc-route"]
     };
   }),
 
@@ -142,7 +172,8 @@ export const lineageJsonServiceRouter = createTRPCRouter({
       ok: true,
       questTemplates,
       childhoodEvents,
-      overworldEvents
+      overworldEvents,
+      versions: versions["quest-event-route"]
     };
   })
 });

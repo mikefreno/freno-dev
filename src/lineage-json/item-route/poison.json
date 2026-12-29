@@ -40,7 +40,7 @@
   },
   {
     "name": "basic lethargic poison",
-    "icon": "Green_Potion",
+    "icon": "Lethargic_Poison_1",
     "effect": {
       "stat": "mana",
       "amount": {
@@ -53,7 +53,7 @@
   },
   {
     "name": "strong lethargic poison",
-    "icon": "Green_Potion_2",
+    "icon": "Lethargic_Poison_2",
     "effect": {
       "stat": "mana",
       "amount": {
@@ -66,7 +66,7 @@
   },
   {
     "name": "ultimate lethargic poison",
-    "icon": "Green_Potion_3",
+    "icon": "Lethargic_Poison_3",
     "effect": {
       "stat": "sanity",
       "amount": {
@@ -79,7 +79,7 @@
   },
   {
     "name": "basic madness poison",
-    "icon": "Green_Potion",
+    "icon": "Madness_Poison_1",
     "effect": {
       "stat": "sanity",
       "amount": {
@@ -92,7 +92,7 @@
   },
   {
     "name": "strong madness poison",
-    "icon": "Green_Potion_2",
+    "icon": "Madness_Poison_2",
     "effect": {
       "stat": "mana",
       "amount": {
@@ -105,7 +105,7 @@
   },
   {
     "name": "ultimate madness poison",
-    "icon": "Green_Potion_3",
+    "icon": "Madness_Poison_3",
     "effect": {
       "stat": "sanity",
       "amount": {

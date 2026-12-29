@@ -2,6 +2,12 @@
   {
     "name": "walk in the Enchanted Forest",
     "cost": 0,
+    "minAge": 16,
+    "seasonal": {
+      "disabledIn": ["winter"],
+      "bonusIn": ["spring"],
+      "description": "Forest walks are dangerous in winter cold, but bloom with life in spring."
+    },
     "alone": {
       "meetingSomeone": 0.15,
       "nothingHappens": 0.25,
@@ -38,6 +44,39 @@
             }
           ]
         }
+      },
+      {
+        "name": "Bitten by a forest creature",
+        "effect": {
+          "healthDamage": 15,
+          "condition": {
+            "name": "bleed",
+            "turns": 3
+          }
+        }
+      },
+      {
+        "name": "Found a cursed stump",
+        "effect": {
+          "sanityDamage": 15
+        }
+      },
+      {
+        "name": "Got lost in a dark thicket",
+        "effect": {
+          "healthDamage": 10,
+          "sanityDamage": 10,
+          "condition": {
+            "name": "fear",
+            "turns": 2
+          }
+        }
+      },
+      {
+        "name": "Tripped a hunter's snare",
+        "effect": {
+          "healthDamage": 20
+        }
       }
     ],
     "randomGood": [
@@ -53,17 +92,56 @@
           "healthRestore": 25,
           "sanityRestore": 25
         }
+      },
+      {
+        "name": "Discovered healing herbs",
+        "effect": {
+          "healthRestore": 30,
+          "sanityRestore": 10
+        }
+      },
+      {
+        "name": "Found a bat wing in a hollow tree",
+        "effect": {
+          "item": {
+            "name": "bat wing",
+            "itemClass": "ingredient"
+          }
+        }
+      },
+      {
+        "name": "Meditated under an ancient oak",
+        "effect": {
+          "sanityRestore": 35
+        }
+      },
+      {
+        "name": "Stumbled upon a hidden shrine",
+        "effect": {
+          "gold": 30,
+          "sanityRestore": 20
+        }
+      },
+      {
+        "name": "Spotted a rare magical mushroom",
+        "effect": {
+          "sanityRestore": 15,
+          "item": {
+            "name": "ghostly residue",
+            "itemClass": "ingredient"
+          }
+        }
       }
     ]
   },
   {
     "name": "go to a Library",
     "cost": 0,
-    "alone": {
-      "meetingSomeone": 0.40,
-      "nothingHappens": 0.40,
-      "randomGood": 0.10,
-      "randomBad": 0.10
+    "minAge": 16,
+    "seasonal": {
+      "disabledIn": [],
+      "bonusIn": [],
+      "description": "Libraries are available year-round — knowledge knows no season."
     },
     "dateCooldown": 10,
     "date": {
@@ -84,6 +162,23 @@
         "effect": {
           "sanityDamage": 25
         }
+      },
+      {
+        "name": "Summoned minor spirits",
+        "effect": {
+          "sanityDamage": 30,
+          "condition": {
+            "name": "fear",
+            "turns": 3
+          }
+        }
+      },
+      {
+        "name": "Accidentally activated a ward",
+        "effect": {
+          "sanityDamage": 15,
+          "healthDamage": 10
+        }
       }
     ],
     "randomGood": [
@@ -98,17 +193,46 @@
         "effect": {
           "gold": 25
         }
+      },
+      {
+        "name": "Discovered an ancient recipe",
+        "effect": {
+          "sanityRestore": 20,
+          "item": {
+            "name": "rat tail",
+            "itemClass": "ingredient"
+          }
+        }
+      },
+      {
+        "name": "Learned a spell insight",
+        "effect": {
+          "sanityRestore": 30
+        }
+      },
+      {
+        "name": "Found a hidden grimoire",
+        "effect": {
+          "gold": 40,
+          "sanityRestore": 15
+        }
+      },
+      {
+        "name": "Met a wise scholar",
+        "effect": {
+          "sanityRestore": 25
+        }
       }
     ]
   },
   {
     "name": "go to the Pub",
     "cost": 25,
-    "alone": {
-      "meetingSomeone": 0.30,
-      "nothingHappens": 0.20,
-      "randomGood": 0.15,
-      "randomBad": 0.35
+    "minAge": 18,
+    "seasonal": {
+      "disabledIn": [],
+      "bonusIn": ["winter", "autumn"],
+      "description": "The pub is coziest in autumn and winter — a warm hearth draws crowds."
     },
     "dateCooldown": 10,
     "date": {
@@ -137,6 +261,46 @@
             }
           ]
         }
+      },
+      {
+        "name": "Got your purse snatched",
+        "effect": {
+          "gold": -50
+        }
+      },
+      {
+        "name": "Drank poisoned ale",
+        "effect": {
+          "healthDamage": 25,
+          "condition": {
+            "name": "poisoned",
+            "turns": 3
+          }
+        }
+      },
+      {
+        "name": "Duel at dawn!",
+        "dungeonTitle": "Pub Backlot",
+        "fight": {
+          "enemies": [
+            {
+              "name": "bandit heavy",
+              "image": "bandit_heavy",
+              "scaler": 1,
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "Cursed by a drunken sorcerer",
+        "effect": {
+          "sanityDamage": 20,
+          "condition": {
+            "name": "chill",
+            "turns": 2
+          }
+        }
       }
     ],
     "randomGood": [
@@ -152,17 +316,42 @@
         "effect": {
           "gold": 75
         }
+      },
+      {
+        "name": "Discovered a hidden stash under a barrel",
+        "effect": {
+          "gold": 100
+        }
+      },
+      {
+        "name": "A handsome stranger bought your round",
+        "effect": {
+          "gold": 25,
+          "sanityRestore": 15
+        }
+      },
+      {
+        "name": "Found a discarded potion",
+        "effect": {
+          "healthRestore": 20
+        }
+      },
+      {
+        "name": "Heard a legendary tale",
+        "effect": {
+          "sanityRestore": 20
+        }
       }
     ]
   },
   {
     "name": "go to a Festival",
     "cost": 50,
-    "alone": {
-      "meetingSomeone": 0.40,
-      "nothingHappens": 0.40,
-      "randomGood": 0.10,
-      "randomBad": 0.10
+    "minAge": 16,
+    "seasonal": {
+      "disabledIn": [],
+      "bonusIn": ["winter", "summer", "autumn"],
+      "description": "Festivals thrive in summer fairs, autumn harvests, and winter solstice celebrations."
     },
     "dateCooldown": 15,
     "date": {
@@ -198,6 +387,12 @@
           "healthDamage": 20,
           "sanityDamage": 25
         }
+      },
+      {
+        "name": "Got your purse stolen by a pickpocket",
+        "effect": {
+          "gold": -40
+        }
       }
     ],
     "randomGood": [
@@ -206,6 +401,41 @@
         "effect": {
           "gold": 100
         }
+      },
+      {
+        "name": "Won the arm wrestling contest!",
+        "effect": {
+          "gold": 75,
+          "sanityRestore": 20
+        }
+      },
+      {
+        "name": "Watched a breathtaking fire show",
+        "effect": {
+          "sanityRestore": 40
+        }
+      },
+      {
+        "name": "Found a discarded amulet",
+        "effect": {
+          "item": {
+            "name": "patch of fur",
+            "itemClass": "junk"
+          }
+        }
+      },
+      {
+        "name": "Met a wandering fortune teller",
+        "effect": {
+          "sanityRestore": 15
+        }
+      },
+      {
+        "name": "Got a free feast from a generous noble",
+        "effect": {
+          "healthRestore": 30,
+          "sanityRestore": 15
+        }
       }
     ]
   },
@@ -213,6 +443,11 @@
     "name": "visit a Soul-Thread Weaver",
     "cost": 250,
     "aloneCooldown": 20,
+    "seasonal": {
+      "disabledIn": [],
+      "bonusIn": [],
+      "description": "The weaver's art transcends the seasons — always available, always mysterious."
+    },
     "alone": {
       "meetingSomeone": 0.65,
       "nothingHappens": 0.35,
@@ -221,4 +456,3 @@
     }
   }
 ]
-

@@ -37,7 +37,7 @@
     "name": "barbed arrow",
     "baseValue": 15,
     "slot": "quiver",
-    "icon": "Arrow",
+    "icon": "Barbed_Arrow",
     "stats": {
       "physicalDamage": 3.5
     },
@@ -49,7 +49,7 @@
     "name": "great arrow",
     "baseValue": 20,
     "slot": "quiver",
-    "icon": "Arrow",
+    "icon": "Great_Arrow",
     "stats": {
       "physicalDamage": 4.0
     },
@@ -62,7 +62,7 @@
     "name": "explosive arrow",
     "baseValue": 40,
     "slot": "quiver",
-    "icon": "Arrow",
+    "icon": "Explosive_Arrow",
     "stats": {
       "physicalDamage": 5.0
     },

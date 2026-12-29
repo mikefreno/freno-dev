@@ -117,7 +117,7 @@
       {
         "item": "adept robes",
         "itemType": "robe",
-        "chance": 1.0
+        "chance": 1
       }
     ],
     "storyDrops": [
@@ -206,9 +206,9 @@
     },
     "drops": [
       {
-        "item": "goblin totem",
+        "item": "Goblin Totem",
         "itemType": "staff",
-        "chance": 1.0
+        "chance": 1
       }
     ],
     "storyDrops": [
@@ -474,7 +474,12 @@
     "goldDropRange": {
       "minimum": 40,
       "maximum": 50
-    }
+    },
+    "storyDrops": [
+      {
+        "item": "infested mine"
+      }
+    ]
   },
   {
     "name": "adept air mage",
@@ -616,7 +621,11 @@
       "fire bolt": "attack_1"
     },
     "drops": [],
-    "storyDrops": [],
+    "storyDrops": [
+      {
+        "item": "rogue magi fortress"
+      }
+    ],
     "goldDropRange": {
       "minimum": 2500,
       "maximum": 3000
@@ -685,7 +694,11 @@
       "wing buffet": "attack_2"
     },
     "drops": [],
-    "storyDrops": [],
+    "storyDrops": [
+      {
+        "item": "cleared dark forest"
+      }
+    ],
     "goldDropRange": {
       "minimum": 2500,
       "maximum": 3000
@@ -694,7 +707,7 @@
   },
   {
     "name": "gladiator",
-    "sprite": "gladiator_ls",
+    "sprite": "gladiator_longsword",
     "beingType": "human",
     "sanity": 50,
     "health": 220,
@@ -820,7 +833,14 @@
       "pierce": "attack_1"
     },
     "drops": [],
-    "storyDrops": [],
+    "storyDrops": [
+      {
+        "item": "the bleeding sun sigil"
+      },
+      {
+        "item": "ronin's confession"
+      }
+    ],
     "goldDropRange": {
       "minimum": 2500,
       "maximum": 3000
@@ -853,7 +873,11 @@
       "shoot": "attack_1"
     },
     "drops": [],
-    "storyDrops": [],
+    "storyDrops": [
+      {
+        "item": "the black ledger"
+      }
+    ],
     "goldDropRange": {
       "minimum": 2500,
       "maximum": 3000
@@ -895,6 +919,1258 @@
       "maximum": 3000
     },
     "armorValue": 50
+  },
+  {
+    "name": "samurai old",
+    "sprite": "samurai_old",
+    "beingType": "human",
+    "sanity": 75,
+    "health": 350,
+    "mana": {
+      "maximum": 80,
+      "regen": 12
+    },
+    "baseResistanceTable": {
+      "physical": 25,
+      "holy": 10,
+      "fire": -10
+    },
+    "baseDamageTable": {
+      "physical": 60,
+      "holy": 20
+    },
+    "attackStrings": [
+      "iaijutsu",
+      "walking strike",
+      "resolve"
+    ],
+    "animationStrings": {
+      "iaijutsu": "attack_1",
+      "walking strike": "attack_2",
+      "resolve": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "ronin katana",
+        "itemType": "melee",
+        "chance": 0.5
+      },
+      {
+        "item": "iron sand",
+        "itemType": "ingredient",
+        "chance": 0.4
+      }
+    ],
+    "storyDrops": [],
+    "goldDropRange": {
+      "minimum": 3500,
+      "maximum": 5000
+    },
+    "armorValue": 40
+  },
+  {
+    "name": "giant spider (Elite)",
+    "sprite": "spider_demon",
+    "beingType": "beast",
+    "sanity": null,
+    "health": 600,
+    "mana": {
+      "maximum": 80,
+      "regen": 15
+    },
+    "attackStrings": [
+      "web slam",
+      "venomous bite",
+      "earthquake"
+    ],
+    "animationStrings": {
+      "web slam": "attack_1",
+      "venomous bite": "attack_2",
+      "earthquake": "attack_3"
+    },
+    "baseResistanceTable": {
+      "poison": 75,
+      "cold": -20,
+      "lightning": -20,
+      "fire": -20
+    },
+    "baseDamageTable": {
+      "physical": 45
+    },
+    "drops": [
+      {
+        "item": "giant spider claw",
+        "itemType": "junk",
+        "chance": 0.6
+      },
+      {
+        "item": "spider essence",
+        "itemType": "ingredient",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 250,
+      "maximum": 400
+    },
+    "phases": [
+      {
+        "triggerHealth": 60,
+        "health": 150,
+        "sprite": "spider_demon",
+        "dialogue": {
+          "1": "ENOUGH!",
+          "2": "FEEL MY RAGE!"
+        },
+        "baseResistanceTable": {
+          "poison": 100,
+          "cold": -30,
+          "lightning": -30,
+          "fire": -30
+        },
+        "baseDamageTable": {
+          "physical": 65
+        },
+        "attackStrings": [
+          "web slam",
+          "venomous bite",
+          "spider dance"
+        ],
+        "animationStrings": {
+          "web slam": "attack_1",
+          "venomous bite": "attack_2",
+          "spider dance": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 1.5
+          },
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          }
+        ]
+      },
+      {
+        "triggerHealth": 20,
+        "health": 80,
+        "sprite": "spider_demon",
+        "dialogue": {
+          "1": "THE BROOD AWAKENS!"
+        },
+        "baseResistanceTable": {
+          "poison": 100,
+          "cold": -40,
+          "lightning": -40,
+          "fire": -40
+        },
+        "baseDamageTable": {
+          "physical": 85
+        },
+        "attackStrings": [
+          "spider dance",
+          "web tsunami",
+          "venomous bite"
+        ],
+        "animationStrings": {
+          "spider dance": "attack_1",
+          "web tsunami": "attack_2",
+          "venomous bite": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2
+          },
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.9
+          }
+        ]
+      }
+    ],
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "giant venomous spider (Elite)",
+    "sprite": "spider_default",
+    "beingType": "beast",
+    "sanity": null,
+    "health": 800,
+    "mana": {
+      "maximum": 120,
+      "regen": 20
+    },
+    "attackStrings": [
+      "venomous bite",
+      "acidic web",
+      "spider dance"
+    ],
+    "animationStrings": {
+      "venomous bite": "attack_1",
+      "acidic web": "attack_2",
+      "spider dance": "attack_3"
+    },
+    "baseResistanceTable": {
+      "poison": 100,
+      "cold": -30,
+      "lightning": -30,
+      "fire": -30
+    },
+    "baseDamageTable": {
+      "physical": 50,
+      "poison": 35
+    },
+    "drops": [
+      {
+        "item": "brood egg",
+        "itemType": "junk",
+        "chance": 0.5
+      },
+      {
+        "item": "pure venom",
+        "itemType": "ingredient",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 350,
+      "maximum": 550
+    },
+    "phases": [
+      {
+        "triggerHealth": 80,
+        "health": 200,
+        "sprite": "spider_default",
+        "dialogue": {
+          "1": "THE BROOD MOTHER RISES!"
+        },
+        "baseResistanceTable": {
+          "poison": 100,
+          "cold": -50,
+          "lightning": -50,
+          "fire": -50
+        },
+        "baseDamageTable": {
+          "physical": 75,
+          "poison": 50
+        },
+        "attackStrings": [
+          "acidic web",
+          "spider dance",
+          "venomous bite"
+        ],
+        "animationStrings": {
+          "acidic web": "attack_1",
+          "spider dance": "attack_2",
+          "venomous bite": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 1.7
+          },
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          }
+        ]
+      },
+      {
+        "triggerHealth": 25,
+        "health": 100,
+        "sprite": "spider_default",
+        "dialogue": {
+          "1": "FEEL THE PAIN!"
+        },
+        "baseResistanceTable": {
+          "poison": 100,
+          "cold": -60,
+          "lightning": -60,
+          "fire": -60
+        },
+        "baseDamageTable": {
+          "physical": 100,
+          "poison": 70
+        },
+        "attackStrings": [
+          "spider dance",
+          "web tsunami",
+          "venomous bite"
+        ],
+        "animationStrings": {
+          "spider dance": "attack_1",
+          "web tsunami": "attack_2",
+          "venomous bite": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2.5
+          },
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.9
+          }
+        ]
+      }
+    ],
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "satyr (Elite)",
+    "sprite": "satyr",
+    "beingType": "demi-human",
+    "sanity": 100,
+    "health": 500,
+    "mana": {
+      "maximum": 80,
+      "regen": 15
+    },
+    "attackStrings": [
+      "poisoned shot",
+      "maddening shot",
+      "berserk charge"
+    ],
+    "animationStrings": {
+      "poisoned shot": "attack_1",
+      "maddening shot": "attack_2",
+      "berserk charge": "attack_3"
+    },
+    "baseResistanceTable": {
+      "physical": 40,
+      "cold": -25,
+      "poison": 10,
+      "holy": 75
+    },
+    "baseDamageTable": {
+      "physical": 25,
+      "poison": 30,
+      "magic": 15
+    },
+    "drops": [
+      {
+        "item": "satyr horn",
+        "itemType": "ingredient",
+        "chance": 0.5
+      },
+      {
+        "item": "flesh shard",
+        "itemType": "junk",
+        "chance": 0.6
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 200,
+      "maximum": 350
+    },
+    "phases": [
+      {
+        "triggerHealth": 50,
+        "health": 120,
+        "sprite": "satyr",
+        "dialogue": {
+          "1": "MADNESS BEGINS!"
+        },
+        "baseResistanceTable": {
+          "physical": 60,
+          "cold": -40,
+          "poison": 30,
+          "holy": 100
+        },
+        "baseDamageTable": {
+          "physical": 45,
+          "poison": 55,
+          "magic": 30
+        },
+        "attackStrings": [
+          "berserk charge",
+          "maddening shot",
+          "poisoned shot"
+        ],
+        "animationStrings": {
+          "berserk charge": "attack_1",
+          "maddening shot": "attack_2",
+          "poisoned shot": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 1.6
+          },
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          }
+        ]
+      },
+      {
+        "triggerHealth": 15,
+        "health": 60,
+        "sprite": "satyr",
+        "dialogue": {
+          "1": "DARKNESS FALLS!"
+        },
+        "baseResistanceTable": {
+          "physical": 70,
+          "cold": -50,
+          "poison": 40,
+          "holy": 120
+        },
+        "baseDamageTable": {
+          "physical": 65,
+          "poison": 80,
+          "magic": 50
+        },
+        "attackStrings": [
+          "berserk charge",
+          "maddening shot",
+          "sacrifice ritual"
+        ],
+        "animationStrings": {
+          "berserk charge": "attack_1",
+          "maddening shot": "attack_2",
+          "sacrifice ritual": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2.2
+          },
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.8
+          }
+        ]
+      }
+    ],
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "harpy (Elite)",
+    "sprite": "harpy",
+    "beingType": "demi-human",
+    "sanity": 100,
+    "health": 500,
+    "mana": {
+      "maximum": 80,
+      "regen": 15
+    },
+    "attackStrings": [
+      "gust",
+      "dive",
+      "aerial strike"
+    ],
+    "animationStrings": {
+      "gust": "attack_1",
+      "dive": "attack_2",
+      "aerial strike": "attack_3"
+    },
+    "baseResistanceTable": {
+      "physical": 40,
+      "cold": -25,
+      "lightning": -40
+    },
+    "baseDamageTable": {
+      "physical": 70
+    },
+    "drops": [
+      {
+        "item": "harpy feather",
+        "itemType": "junk",
+        "chance": 0.7
+      },
+      {
+        "item": "bird egg",
+        "itemType": "ingredient",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 200,
+      "maximum": 350
+    },
+    "phases": [
+      {
+        "triggerHealth": 50,
+        "health": 120,
+        "sprite": "harpy",
+        "dialogue": {
+          "1": "THE SKY IS OURS!"
+        },
+        "baseResistanceTable": {
+          "physical": 60,
+          "cold": -40,
+          "lightning": -60
+        },
+        "baseDamageTable": {
+          "physical": 100
+        },
+        "attackStrings": [
+          "aerial strike",
+          "gust",
+          "dive"
+        ],
+        "animationStrings": {
+          "aerial strike": "attack_1",
+          "gust": "attack_2",
+          "dive": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 1.7
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.8
+          }
+        ]
+      },
+      {
+        "triggerHealth": 15,
+        "health": 60,
+        "sprite": "harpy",
+        "dialogue": {
+          "1": "FEAR THE WIND!"
+        },
+        "baseResistanceTable": {
+          "physical": 70,
+          "cold": -50,
+          "lightning": -70
+        },
+        "baseDamageTable": {
+          "physical": 130
+        },
+        "attackStrings": [
+          "aerial strike",
+          "wind tornado",
+          "dive"
+        ],
+        "animationStrings": {
+          "aerial strike": "attack_1",
+          "wind tornado": "attack_2",
+          "dive": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2.3
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.9
+          }
+        ]
+      }
+    ],
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.8
+      }
+    ]
+  },
+  {
+    "name": "centaur (Elite)",
+    "sprite": "centaur",
+    "beingType": "demi-human",
+    "sanity": 50,
+    "health": 700,
+    "mana": {
+      "maximum": 80,
+      "regen": 15
+    },
+    "attackStrings": [
+      "stampede",
+      "chop",
+      "war cry"
+    ],
+    "animationStrings": {
+      "stampede": "attack_1",
+      "chop": "attack_2",
+      "war cry": "attack_3"
+    },
+    "baseResistanceTable": {
+      "physical": 45,
+      "cold": -25,
+      "poison": 0,
+      "holy": 75
+    },
+    "baseDamageTable": {
+      "physical": 65
+    },
+    "drops": [
+      {
+        "item": "antler trophy",
+        "itemType": "ingredient",
+        "chance": 0.5
+      },
+      {
+        "item": "centaur hide",
+        "itemType": "junk",
+        "chance": 0.6
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 250,
+      "maximum": 450
+    },
+    "phases": [
+      {
+        "triggerHealth": 70,
+        "health": 180,
+        "sprite": "centaur",
+        "dialogue": {
+          "1": "I AM UNSTOPPABLE!"
+        },
+        "baseResistanceTable": {
+          "physical": 65,
+          "cold": -40,
+          "poison": 20,
+          "holy": 100
+        },
+        "baseDamageTable": {
+          "physical": 95
+        },
+        "attackStrings": [
+          "war cry",
+          "stampede",
+          "hoof slam"
+        ],
+        "animationStrings": {
+          "war cry": "attack_1",
+          "stampede": "attack_2",
+          "hoof slam": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 1.8
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.8
+          }
+        ]
+      },
+      {
+        "triggerHealth": 20,
+        "health": 90,
+        "sprite": "centaur",
+        "dialogue": {
+          "1": "THE HERD FOLLOWS!"
+        },
+        "baseResistanceTable": {
+          "physical": 80,
+          "cold": -50,
+          "poison": 30,
+          "holy": 120
+        },
+        "baseDamageTable": {
+          "physical": 130
+        },
+        "attackStrings": [
+          "war cry",
+          "stampede",
+          "charge"
+        ],
+        "animationStrings": {
+          "war cry": "attack_1",
+          "stampede": "attack_2",
+          "charge": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2.4
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.9
+          }
+        ]
+      }
+    ],
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.8
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.8
+      }
+    ]
+  },
+  {
+    "name": "legionnaire (Elite)",
+    "sprite": "gladiator_shortsword",
+    "beingType": "human",
+    "sanity": 50,
+    "health": 600,
+    "mana": {
+      "maximum": 60,
+      "regen": 12
+    },
+    "attackStrings": [
+      "serrate",
+      "stab",
+      "shield bash"
+    ],
+    "animationStrings": {
+      "serrate": "attack_1",
+      "stab": "attack_2",
+      "shield bash": "attack_3"
+    },
+    "baseResistanceTable": {
+      "physical": 50,
+      "cold": -15,
+      "poison": -15,
+      "lightning": -15
+    },
+    "baseDamageTable": {
+      "physical": 75
+    },
+    "drops": [
+      {
+        "item": "legion shard",
+        "itemType": "junk",
+        "chance": 0.6
+      },
+      {
+        "item": "iron gauntlet",
+        "itemType": "melee",
+        "chance": 0.2
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 200,
+      "maximum": 350
+    },
+    "phases": [
+      {
+        "triggerHealth": 60,
+        "health": 150,
+        "sprite": "gladiator_shortsword",
+        "dialogue": {
+          "1": "FOR THE LEGION!"
+        },
+        "baseResistanceTable": {
+          "physical": 70,
+          "cold": -30,
+          "poison": -30,
+          "lightning": -30
+        },
+        "baseDamageTable": {
+          "physical": 110
+        },
+        "attackStrings": [
+          "shield bash",
+          "stab",
+          "serrate"
+        ],
+        "animationStrings": {
+          "shield bash": "attack_1",
+          "stab": "attack_2",
+          "serrate": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 1.7
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.8
+          }
+        ]
+      },
+      {
+        "triggerHealth": 20,
+        "health": 80,
+        "sprite": "gladiator_shortsword",
+        "dialogue": {
+          "1": "TOTAL ANNIHILATION!"
+        },
+        "baseResistanceTable": {
+          "physical": 85,
+          "cold": -45,
+          "poison": -45,
+          "lightning": -45
+        },
+        "baseDamageTable": {
+          "physical": 160
+        },
+        "attackStrings": [
+          "shield bash",
+          "stab",
+          "legion charge"
+        ],
+        "animationStrings": {
+          "shield bash": "attack_1",
+          "stab": "attack_2",
+          "legion charge": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2.2
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.9
+          }
+        ]
+      }
+    ],
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.8
+      }
+    ]
+  },
+  {
+    "name": "gladiator (Elite)",
+    "sprite": "gladiator_longsword",
+    "beingType": "human",
+    "sanity": 50,
+    "health": 900,
+    "mana": {
+      "maximum": 80,
+      "regen": 15
+    },
+    "attackStrings": [
+      "stab",
+      "pierce",
+      "arena fury"
+    ],
+    "animationStrings": {
+      "stab": "attack_1",
+      "pierce": "attack_2",
+      "arena fury": "attack_3"
+    },
+    "baseResistanceTable": {
+      "physical": 60,
+      "poison": -20
+    },
+    "baseDamageTable": {
+      "physical": 95
+    },
+    "drops": [
+      {
+        "item": "gladiator token",
+        "itemType": "junk",
+        "chance": 0.7
+      },
+      {
+        "item": "battle axe",
+        "itemType": "melee",
+        "chance": 0.25
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 350,
+      "maximum": 600
+    },
+    "phases": [
+      {
+        "triggerHealth": 90,
+        "health": 220,
+        "sprite": "gladiator_longsword",
+        "dialogue": {
+          "1": "ARENA FURY!"
+        },
+        "baseResistanceTable": {
+          "physical": 80,
+          "poison": -35
+        },
+        "baseDamageTable": {
+          "physical": 140
+        },
+        "attackStrings": [
+          "arena fury",
+          "stab",
+          "pierce"
+        ],
+        "animationStrings": {
+          "arena fury": "attack_1",
+          "stab": "attack_2",
+          "pierce": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.9
+          }
+        ]
+      },
+      {
+        "triggerHealth": 30,
+        "health": 120,
+        "sprite": "gladiator_longsword",
+        "dialogue": {
+          "1": "UNTIL MY LAST BREATH!"
+        },
+        "baseResistanceTable": {
+          "physical": 95,
+          "poison": -50
+        },
+        "baseDamageTable": {
+          "physical": 200
+        },
+        "attackStrings": [
+          "arena fury",
+          "stab",
+          "death blow"
+        ],
+        "animationStrings": {
+          "arena fury": "attack_1",
+          "stab": "attack_2",
+          "death blow": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2.8
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.9
+          }
+        ]
+      }
+    ],
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 2
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.9
+      }
+    ]
+  },
+  {
+    "name": "lizardman (Elite)",
+    "sprite": "lizardman",
+    "beingType": "human",
+    "sanity": 50,
+    "health": 600,
+    "mana": {
+      "maximum": 60,
+      "regen": 12
+    },
+    "attackStrings": [
+      "stab",
+      "pierce",
+      "scaleslash"
+    ],
+    "animationStrings": {
+      "stab": "attack_1",
+      "pierce": "attack_2",
+      "scaleslash": "attack_3"
+    },
+    "baseResistanceTable": {
+      "physical": 20,
+      "poison": 30,
+      "cold": 30,
+      "fire": 30
+    },
+    "baseDamageTable": {
+      "physical": 70,
+      "fire": 35
+    },
+    "drops": [
+      {
+        "item": "lizard scale",
+        "itemType": "ingredient",
+        "chance": 0.6
+      },
+      {
+        "item": "toxic gland",
+        "itemType": "ingredient",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 200,
+      "maximum": 350
+    },
+    "phases": [
+      {
+        "triggerHealth": 60,
+        "health": 150,
+        "sprite": "lizardman",
+        "dialogue": {
+          "1": "SCALES OF RAGE!"
+        },
+        "baseResistanceTable": {
+          "physical": 40,
+          "poison": 50,
+          "cold": 50,
+          "fire": 50
+        },
+        "baseDamageTable": {
+          "physical": 100,
+          "fire": 60
+        },
+        "attackStrings": [
+          "scaleslash",
+          "stab",
+          "pierce"
+        ],
+        "animationStrings": {
+          "scaleslash": "attack_1",
+          "stab": "attack_2",
+          "pierce": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 1.7
+          },
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          }
+        ]
+      },
+      {
+        "triggerHealth": 20,
+        "health": 80,
+        "sprite": "lizardman",
+        "dialogue": {
+          "1": "SCALY FURY!"
+        },
+        "baseResistanceTable": {
+          "physical": 50,
+          "poison": 70,
+          "cold": 70,
+          "fire": 70
+        },
+        "baseDamageTable": {
+          "physical": 140,
+          "fire": 90
+        },
+        "attackStrings": [
+          "scaleslash",
+          "stab",
+          "toxic breath"
+        ],
+        "animationStrings": {
+          "scaleslash": "attack_1",
+          "stab": "attack_2",
+          "toxic breath": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2.3
+          },
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          }
+        ]
+      }
+    ],
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "the contractor",
+    "sprite": "demon_samurai_p1",
+    "beingType": "human",
+    "sanity": 60,
+    "health": 1200,
+    "mana": {
+      "maximum": 200,
+      "regen": 25
+    },
+    "attackStrings": [
+      "nodachi sweep",
+      "dark pact",
+      "summon samurai"
+    ],
+    "animationStrings": {
+      "nodachi sweep": "attack_1",
+      "dark pact": "attack_2",
+      "summon samurai": "attack_3"
+    },
+    "baseResistanceTable": {
+      "physical": 40,
+      "holy": -75,
+      "lightning": 25,
+      "cold": 25,
+      "fire": 15
+    },
+    "baseDamageTable": {
+      "physical": 60,
+      "magic": 40,
+      "fire": 30
+    },
+    "phases": [
+      {
+        "triggerHealth": 0.66,
+        "sprite": "demon_samurai_p2",
+        "dialogue": {
+          "1": "I was a lord.",
+          "2": "I am now His instrument."
+        },
+        "baseResistanceTable": {
+          "physical": 45,
+          "holy": -75,
+          "lightning": 10,
+          "cold": 10,
+          "fire": 30
+        },
+        "baseDamageTable": {
+          "physical": 75,
+          "magic": 50,
+          "fire": 40,
+          "raw": 5
+        },
+        "attackStrings": [
+          "nodachi cleave",
+          "shadow step",
+          "blood writ"
+        ],
+        "animationStrings": {
+          "nodachi cleave": "attack_1",
+          "shadow step": "attack_2",
+          "blood writ": "attack_3"
+        },
+        "affixes": [
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          }
+        ]
+      },
+      {
+        "triggerHealth": 0.33,
+        "sprite": "demon_samurai_p2",
+        "dialogue": {
+          "1": "The bleeding sun sets.",
+          "2": "I am the dawn."
+        },
+        "baseResistanceTable": {
+          "physical": 50,
+          "holy": -50,
+          "lightning": 0,
+          "cold": 0,
+          "fire": 60
+        },
+        "baseDamageTable": {
+          "physical": 95,
+          "magic": 65,
+          "fire": 55,
+          "raw": 10
+        },
+        "attackStrings": [
+          "killing blow",
+          "iron dawn",
+          "final pact"
+        ],
+        "animationStrings": {
+          "killing blow": "attack_1",
+          "iron dawn": "attack_2",
+          "final pact": "attack_4"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 1.3
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.9
+          }
+        ]
+      }
+    ],
+    "drops": [],
+    "storyDrops": [
+      {
+        "item": "the contractor's head"
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 5000,
+      "maximum": 10000
+    },
+    "armorValue": 60,
+    "isFinaleBoss": true
   }
 ]
-

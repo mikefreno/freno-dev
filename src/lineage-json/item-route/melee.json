@@ -6,7 +6,7 @@
     "attacks": [
       "hit"
     ],
-    "icon": "Wood_Log",
+    "icon": "Stick",
     "stats": {
       "physicalDamage": 2.5
     }
@@ -18,7 +18,7 @@
     "attacks": [
       "hit"
     ],
-    "icon": "Wood_Log",
+    "icon": "Big_Stick",
     "stats": {
       "physicalDamage": 4.5
     },
@@ -37,6 +37,18 @@
     "stats": {
       "physicalDamage": 1.5,
       "fireDamage": 1.5
+    }
+  },
+  {
+    "name": "rusty dagger",
+    "baseValue": 300,
+    "slot": "one-hand",
+    "attacks": [
+      "stab"
+    ],
+    "icon": "Rusty_Dagger",
+    "stats": {
+      "physicalDamage": 4.0
     }
   },
   {
@@ -70,7 +82,7 @@
     "attacks": [
       "crushing blow"
     ],
-    "icon": "Hammer",
+    "icon": "Mace",
     "stats": {
       "physicalDamage": 6.5
     },
@@ -85,7 +97,7 @@
     "attacks": [
       "crushing blow"
     ],
-    "icon": "Hammer",
+    "icon": "Rat_Smasher",
     "stats": {
       "physicalDamage": 10.5
     },
@@ -100,7 +112,7 @@
     "attacks": [
       "slash"
     ],
-    "icon": "Iron_Sword",
+    "icon": "Longsword",
     "stats": {
       "physicalDamage": 10.0
     },
@@ -117,7 +129,7 @@
       "slash",
       "cleave"
     ],
-    "icon": "Iron_Sword",
+    "icon": "Bastard_Sword",
     "stats": {
       "physicalDamage": 20.0
     },
@@ -158,6 +170,22 @@
     }
   },
   {
+    "name": "battle axe",
+    "baseValue": 30000,
+    "slot": "one-hand",
+    "attacks": [
+      "slash",
+      "cleave"
+    ],
+    "icon": "Battle_Axe",
+    "stats": {
+      "physicalDamage": 22.0
+    },
+    "requirements": {
+      "strength": 16
+    }
+  },
+  {
     "name": "zweihänder",
     "baseValue": 34000,
     "slot": "two-hand",
@@ -165,7 +193,7 @@
       "slash",
       "cleave"
     ],
-    "icon": "Iron_Sword",
+    "icon": "Zweihander",
     "stats": {
       "physicalDamage": 29.5
     },
@@ -181,7 +209,7 @@
       "slash",
       "serrate"
     ],
-    "icon": "Knife",
+    "icon": "Grotesque_Dagger",
     "stats": {
       "physicalDamage": 18.0,
       "poisonDamage": 4.0
@@ -198,7 +226,7 @@
     "attacks": [
       "hack"
     ],
-    "icon": "Axe",
+    "icon": "Greataxe",
     "stats": {
       "physicalDamage": 33.5
     },
@@ -214,7 +242,7 @@
       "slash",
       "cleave"
     ],
-    "icon": "Iron_Sword",
+    "icon": "Greatsword",
     "stats": {
       "physicalDamage": 37.5
     },
@@ -230,7 +258,7 @@
       "slash",
       "cleave"
     ],
-    "icon": "Golden_Sword",
+    "icon": "Royal_Longsword",
     "stats": {
       "physicalDamage": 30.0,
       "magicDamage": 5.0
@@ -241,18 +269,68 @@
     }
   },
   {
+    "name": "iron gauntlet",
+    "baseValue": 90000,
+    "slot": "one-hand",
+    "attacks": [
+      "punch",
+      "crushing blow"
+    ],
+    "icon": "Iron_Gauntlet",
+    "stats": {
+      "physicalDamage": 26.0
+    },
+    "requirements": {
+      "strength": 28
+    }
+  },
+  {
+    "name": "old katana",
+    "baseValue": 120000,
+    "slot": "one-hand",
+    "attacks": [
+      "slash",
+      "hack"
+    ],
+    "icon": "Old_Katana",
+    "stats": {
+      "physicalDamage": 28.0
+    },
+    "requirements": {
+      "strength": 22,
+      "dexterity": 18
+    }
+  },
+  {
     "name": "barbarian war axe",
     "baseValue": 150000,
     "slot": "one-hand",
     "attacks": [
       "hack"
     ],
-    "icon": "Axe",
+    "icon": "Barbarian_War_Axe",
     "stats": {
       "physicalDamage": 30.5
     },
     "requirements": {
       "strength": 33
+    }
+  },
+  {
+    "name": "ronin katana",
+    "baseValue": 180000,
+    "slot": "one-hand",
+    "attacks": [
+      "slash",
+      "hack"
+    ],
+    "icon": "Ronin_Katana",
+    "stats": {
+      "physicalDamage": 32.0
+    },
+    "requirements": {
+      "strength": 26,
+      "dexterity": 24
     }
   },
   {
@@ -263,7 +341,7 @@
       "slash",
       "cleave"
     ],
-    "icon": "Golden_Sword",
+    "icon": "Knight_Greatsword",
     "stats": {
       "physicalDamage": 35.5
     },
@@ -279,7 +357,7 @@
       "slash",
       "cleave"
     ],
-    "icon": "Golden_Sword",
+    "icon": "Crusader_Longsword",
     "stats": {
       "physicalDamage": 27.0,
       "holyDamage": 6.0

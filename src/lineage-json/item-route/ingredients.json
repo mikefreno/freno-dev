@@ -5,9 +5,89 @@
     "baseValue": 10
   },
   {
+    "name": "bone",
+    "icon": "Bone",
+    "baseValue": 10
+  },
+  {
     "name": "rat tail",
     "icon": "Rat_Tail",
     "baseValue": 15
+  },
+  {
+    "name": "bird egg",
+    "icon": "Bird_Egg",
+    "baseValue": 15
+  },
+  {
+    "name": "lizard scale",
+    "icon": "Lizard_Scale",
+    "baseValue": 15
+  },
+  {
+    "name": "spider fang",
+    "icon": "Spider_Fang",
+    "baseValue": 15
+  },
+  {
+    "name": "spider silk",
+    "icon": "Spider_Silk",
+    "baseValue": 20
+  },
+  {
+    "name": "antler",
+    "icon": "Antler",
+    "baseValue": 20
+  },
+  {
+    "name": "poison dart",
+    "icon": "Poison_Dart",
+    "baseValue": 20
+  },
+  {
+    "name": "iron sand",
+    "icon": "Iron_Sand",
+    "baseValue": 25
+  },
+  {
+    "name": "spider essence",
+    "icon": "Spider_Essence",
+    "baseValue": 25
+  },
+  {
+    "name": "toxic gland",
+    "icon": "Toxic_Gland",
+    "baseValue": 25
+  },
+  {
+    "name": "satyr horn",
+    "icon": "Satyr_Horn",
+    "baseValue": 30
+  },
+  {
+    "name": "venom sac",
+    "icon": "Venom_Sac",
+    "baseValue": 30
+  },
+  {
+    "name": "pure venom",
+    "icon": "Pure_Venom",
+    "baseValue": 40
+  },
+  {
+    "name": "necrotic shard",
+    "icon": "Necrotic_Shard",
+    "baseValue": 40
+  },
+  {
+    "name": "antler trophy",
+    "icon": "Antler_Trophy",
+    "baseValue": 60
+  },
+  {
+    "name": "gryphon claw",
+    "icon": "Gryphon_Claw",
+    "baseValue": 60
   },
   {
     "name": "ghostly residue",

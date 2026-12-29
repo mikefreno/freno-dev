@@ -41,7 +41,7 @@
   {
     "name": "steel chestpiece",
     "baseValue": 5000,
-    "icon": "Iron_Armor",
+    "icon": "Steel_Armor",
     "slot": "body",
     "stats": {
       "armor": 25.0
@@ -53,7 +53,7 @@
   {
     "name": "barbarian king armor",
     "baseValue": 10000,
-    "icon": "Leather_Armor",
+    "icon": "Barbarian_King_Armor",
     "slot": "body",
     "stats": {
       "armor": 20.0,
@@ -66,7 +66,7 @@
   {
     "name": "knight's breastplate",
     "baseValue": 15000,
-    "icon": "Iron_Armor",
+    "icon": "Knight_Breastplate",
     "slot": "body",
     "stats": {
       "armor": 30.0
@@ -79,7 +79,7 @@
   {
     "name": "crusader's breastplate",
     "baseValue": 75000,
-    "icon": "Iron_Armor",
+    "icon": "Crusader_Breastplate",
     "slot": "body",
     "stats": {
       "armor": 30.0,
@@ -94,7 +94,7 @@
   {
     "name": "soldier of fortune",
     "baseValue": 225000,
-    "icon": "Iron_Armor",
+    "icon": "Fortune_Armor",
     "slot": "body",
     "stats": {
       "armor": 58.0
@@ -106,7 +106,7 @@
   {
     "name": "kingsman chestpiece",
     "baseValue": 550000,
-    "icon": "Iron_Armor",
+    "icon": "Kingsman_Armor",
     "slot": "body",
     "stats": {
       "armor": 50.0,

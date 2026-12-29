@@ -27,7 +27,7 @@
   },
   {
     "name": "cracked focus",
-    "icon": "Focus_1",
+    "icon": "Cracked_Focus",
     "slot": "off-hand",
     "stats": {
       "magicDamage": 15
@@ -39,7 +39,7 @@
   },
   {
     "name": "buzzing focus",
-    "icon": "Focus_1",
+    "icon": "Buzzing_Focus",
     "slot": "off-hand",
     "stats": {
       "magicDamage": 10,
@@ -176,7 +176,7 @@
   },
   {
     "name": "legendary focus",
-    "icon": "Focus_4",
+    "icon": "Legendary_Focus",
     "slot": "off-hand",
     "stats": {
       "mana": 600,

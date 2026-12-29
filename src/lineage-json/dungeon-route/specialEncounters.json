@@ -121,6 +121,288 @@
         }
       }
     }
+  },
+  {
+    "name": "wandering merchant",
+    "image": "wandering_merchant",
+    "prompt": "A weathered merchant trots toward you with a cart full of curios. 'Care to browse, friend? I've got wares that could save your life—or end it, if you're feeling lucky.'",
+    "choices": [
+      {
+        "label": "Buy a health potion (50 gold)",
+        "outcome": {
+          "chance": 1.0,
+          "message": "You hand over 50 gold and receive a glimmering health potion. The merchant tips his hat and continues on his way.",
+          "result": {
+            "drops": [
+              {
+                "name": "basic healing potion",
+                "itemType": "potion",
+                "chance": 1.0
+              }
+            ],
+            "gold": {
+              "min": -50,
+              "max": -50
+            }
+          }
+        }
+      },
+      {
+        "label": "Rob the merchant",
+        "outcome": {
+          "chance": 1.0,
+          "message": "The merchant's eyes narrow as you reach for your blade. 'Wrong customer to try that on, friend!' He whistles and a hulking bodyguard emerges from the shadows.",
+          "result": {
+            "battle": [
+              "bandit"
+            ]
+          }
+        }
+      },
+      {
+        "label": "Politely decline",
+        "outcome": {
+          "chance": 1.0,
+          "message": "The merchant shrugs good-naturedly. 'Offer stands if you change your mind.' He trundles off, whistling a jaunty tune.",
+          "result": null
+        }
+      }
+    ]
+  },
+  {
+    "name": "shrine",
+    "image": "shrine",
+    "prompt": "A small, weathered shrine sits nestled against the cavern wall. Candles flicker with an unnatural flame. Offer a prayer?",
+    "goodOutcome": {
+      "chance": 0.35,
+      "message": "A warm light envelops you. You feel blessed—your wounds mend and your mind clears.",
+      "result": {
+        "effect": {
+          "health": 40,
+          "sanity": 40,
+          "mana": 40
+        }
+      }
+    },
+    "neutralOutcome": {
+      "chance": 0.40,
+      "message": "Your prayer is met with silence, but you feel a faint sense of peace.",
+      "result": {
+        "effect": {
+          "sanity": 10
+        }
+      }
+    },
+    "badOutcome": {
+      "chance": 0.25,
+      "message": "The candles extinguish as a dark presence stirs. The shrine was not meant for your kind.",
+      "result": {
+        "effect": {
+          "sanity": -25,
+          "health": -15
+        }
+      }
+    }
+  },
+  {
+    "name": "trapped cache",
+    "image": "trapped_cache",
+    "prompt": "You spot a concealed compartment in the wall. It looks like someone's hidden cache, but tripwires gleam faintly in the dim light.",
+    "goodOutcome": {
+      "chance": 0.30,
+      "message": "Your deft fingers disable the trap effortlessly. The cache yields fine loot!",
+      "result": {
+        "gold": {
+          "min": 80,
+          "max": 200
+        },
+        "drops": [
+          {
+            "name": "iron chestpiece",
+            "itemType": "bodyArmor",
+            "chance": 0.15
+          }
+        ]
+      }
+    },
+    "neutralOutcome": {
+      "chance": 0.50,
+      "message": "You trigger a minor trap—a dart nicks your arm—but manage to grab some coin before retreating.",
+      "result": {
+        "effect": {
+          "health": -10,
+          "sanity": -5
+        },
+        "gold": {
+          "min": 20,
+          "max": 60
+        }
+      }
+    },
+    "badOutcome": {
+      "chance": 0.20,
+      "message": "The floor gives way beneath you! You land in a den of angry creatures.",
+      "result": {
+        "battle": [
+          "giant rat",
+          "giant rat"
+        ]
+      }
+    }
+  },
+  {
+    "name": "mysterious stranger",
+    "image": "mysterious_stranger",
+    "prompt": "A hooded figure stands motionless in the shadows. As you approach, they speak in a low, resonant voice. 'I have been expecting you.'",
+    "goodOutcome": {
+      "chance": 0.30,
+      "message": "The stranger presses a warm coin into your palm. 'Fortune favors the bold.' You glance down—it's an old gold piece of considerable value. When you look up, they are gone.",
+      "result": {
+        "gold": {
+          "min": 100,
+          "max": 300
+        },
+        "effect": {
+          "sanity": 15
+        }
+      }
+    },
+    "neutralOutcome": {
+      "chance": 0.45,
+      "message": "The stranger stares through you for a long moment, then chuckles softly. 'Not yet, then.' They melt back into the shadows, leaving you unsettled but unharmed.",
+      "result": {
+        "effect": {
+          "sanity": -5
+        }
+      }
+    },
+    "badOutcome": {
+      "chance": 0.25,
+      "message": "'You are not the one,' the stranger hisses. Their form shifts and distorts—they were never human. Prepare to fight!",
+      "result": {
+        "battle": [
+          "ghost"
+        ]
+      }
+    }
+  },
+  {
+    "name": "haunted relic",
+    "image": "haunted_relic",
+    "prompt": "A ornate relic pulses with a faint, sickly glow on a pedestal. Whispers curl at the edge of your hearing. Touching it would surely have consequences.",
+    "goodOutcome": {
+      "chance": 0.25,
+      "message": "You channel your will into the relic, purifying its corruption. It transforms into a radiant charm that hums with protective energy.",
+      "result": {
+        "effect": {
+          "sanity": 30,
+          "health": 20
+        },
+        "drops": [
+          {
+            "name": "iron chestpiece",
+            "itemType": "bodyArmor",
+            "chance": 0.1
+          }
+        ]
+      }
+    },
+    "neutralOutcome": {
+      "chance": 0.45,
+      "message": "You leave the relic undisturbed. The whispers fade as you back away, but you can't shake the feeling of being watched.",
+      "result": {
+        "effect": {
+          "sanity": -5
+        }
+      }
+    },
+    "badOutcome": {
+      "chance": 0.30,
+      "message": "Your fingers brush the relic and a jolt of pure dread surges through you. Visions of ancient horrors flood your mind, and the relic shatters, releasing a vengeful spirit.",
+      "result": {
+        "effect": {
+          "sanity": -40,
+          "health": -20,
+          "mana": -20
+        }
+      }
+    }
+  },
+  {
+    "name": "healing spring",
+    "image": "healing_spring",
+    "prompt": "A crystal-clear pool shimmers in an underground grotto. Steam rises from its surface and the air smells of minerals and herbs. The waters beckon.",
+    "goodOutcome": {
+      "chance": 0.35,
+      "message": "You submerge yourself in the warm waters. The spring's magic seeps into your very being, restoring your vitality completely.",
+      "result": {
+        "effect": {
+          "health": 80,
+          "sanity": 30,
+          "mana": 50
+        }
+      }
+    },
+    "neutralOutcome": {
+      "chance": 0.45,
+      "message": "The water is pleasantly warm and soothing. You rest for a while and feel somewhat refreshed.",
+      "result": {
+        "effect": {
+          "health": 20,
+          "sanity": 10
+        }
+      }
+    },
+    "badOutcome": {
+      "chance": 0.20,
+      "message": "The water burns! It's not a healing spring but a pool of acidic runoff. You scramble out, skin stinging.",
+      "result": {
+        "effect": {
+          "health": -25,
+          "sanity": -10
+        }
+      }
+    }
+  },
+  {
+    "name": "forgotten library",
+    "image": "forgotten_library",
+    "prompt": "Dusty shelves line the walls of a collapsed chamber. Ancient tomes and scrolls lie scattered about, their knowledge waiting to be reclaimed.",
+    "goodOutcome": {
+      "chance": 0.30,
+      "message": "You find a remarkably well-preserved tome of arcane wisdom. Reading it expands your mind and you pocket a few valuable pages.",
+      "result": {
+        "effect": {
+          "sanity": 40,
+          "mana": 30
+        },
+        "drops": [
+          {
+            "name": "spell scroll",
+            "itemType": "junk",
+            "chance": 0.3
+          }
+        ]
+      }
+    },
+    "neutralOutcome": {
+      "chance": 0.45,
+      "message": "Most of the texts have decayed beyond readability. You glean a few fragments of useful knowledge before the dust becomes too much.",
+      "result": {
+        "effect": {
+          "sanity": 10
+        }
+      }
+    },
+    "badOutcome": {
+      "chance": 0.25,
+      "message": "A book you pull from the shelf is chained—and the chain pulls a lever. The floor rotates beneath you, dropping you into a lower chamber filled with hostile creatures.",
+      "result": {
+        "battle": [
+          "skeleton",
+          "skeleton"
+        ]
+      }
+    }
   }
 ]
-
