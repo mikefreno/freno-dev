@@ -223,7 +223,7 @@
     {
         "name": "Monster Breeding Ranch",
         "description": "Here, creatures of nightmare and wonder are reared. Some are bred for their power in battle, others for exotic pets. All fetch a fair price on the market.",
-        "requires": {"requirement":"dark forest", "message": "This project will require an immense amount of land. Clear out the Dark Forest and you will have all the land you need.", "removes":false},
+        "requires": {"requirement":"cleared dark forest", "message": "This project will require an immense amount of land. Clear out the Dark Forest and you will have all the land you need.", "removes":false},
         "cost": 220000,
         "turnsPerReturn": 15,
         "goldReturnRange": {"min": 2000, "max": 6000},

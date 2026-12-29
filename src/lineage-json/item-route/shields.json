@@ -2,7 +2,7 @@
   {
     "name": "block of wood",
     "baseValue": 100,
-    "icon": "Wooden_Shield",
+    "icon": "Wood_Block",
     "slot": "one-hand",
     "stats": {
       "armor": 4.0,
@@ -12,7 +12,7 @@
   {
     "name": "cheap buckler",
     "baseValue": 500,
-    "icon": "Wooden_Shield",
+    "icon": "Buckler",
     "slot": "one-hand",
     "stats": {
       "armor": 6.0,
@@ -22,7 +22,7 @@
   {
     "name": "block of iron",
     "baseValue": 1000,
-    "icon": "Iron_Shield",
+    "icon": "Iron_Block",
     "slot": "one-hand",
     "stats": {
       "armor": 9.0,
@@ -48,7 +48,7 @@
   {
     "name": "kite shield",
     "baseValue": 14000,
-    "icon": "Iron_Shield",
+    "icon": "Kite_Shield",
     "slot": "one-hand",
     "stats": {
       "armor": 10.0,
@@ -61,7 +61,7 @@
   {
     "name": "pavise",
     "baseValue": 32000,
-    "icon": "Iron_Shield",
+    "icon": "Pavise",
     "slot": "one-hand",
     "stats": {
       "armor": 14.0,
@@ -74,7 +74,7 @@
   {
     "name": "great shield",
     "baseValue": 80000,
-    "icon": "Iron_Shield",
+    "icon": "Great_Shield",
     "slot": "one-hand",
     "stats": {
       "armor": 20.0,
@@ -87,7 +87,7 @@
   {
     "name": "royal great shield",
     "baseValue": 120000,
-    "icon": "Iron_Shield",
+    "icon": "Royal_Great_Shield",
     "slot": "one-hand",
     "stats": {
       "armor": 30.0,
@@ -100,7 +100,7 @@
   {
     "name": "shield of glory",
     "baseValue": 350000,
-    "icon": "Iron_Shield",
+    "icon": "Shield_Of_Glory",
     "slot": "one-hand",
     "stats": {
       "armor": 40.0,

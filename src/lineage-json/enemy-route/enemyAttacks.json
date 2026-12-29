@@ -559,7 +559,7 @@
   {
     "name": "pulse",
     "manaCost": 10,
-    "target": "single",
+    "targets": "single",
     "baseHitChance": 0.90,
     "damageTable": {
       "magic": 6
@@ -568,7 +568,7 @@
   {
     "name": "dark burst",
     "manaCost": 15,
-    "target": "area",
+    "targets": "area",
     "baseHitChance": 1.0,
     "damageTable": {
       "poison": 2,
@@ -578,7 +578,7 @@
   {
     "name": "dark bolt",
     "manaCost": 20,
-    "target": "single",
+    "targets": "single",
     "baseHitChance": 1.0,
     "damageTable": {
       "poison": 3,
@@ -588,7 +588,7 @@
   {
     "name": "fire bolt",
     "manaCost": 20,
-    "target": "single",
+    "targets": "single",
     "baseHitChance": 1.0,
     "damageTable": {
       "fire": 10
@@ -603,7 +603,7 @@
   {
     "name": "frost",
     "manaCost": 20,
-    "target": "single",
+    "targets": "single",
     "baseHitChance": 1.0,
     "damageTable": {
       "cold": 6
@@ -618,7 +618,7 @@
   {
     "name": "gust",
     "manaCost": 10,
-    "target": "single",
+    "targets": "single",
     "baseHitChance": 1.0,
     "damageTable": {
       "physical": 6
@@ -849,6 +849,1179 @@
         "chance": 0.5
       }
     ]
+  },
+  {
+    "name": "vicious stab",
+    "manaCost": 10,
+    "targets": "single",
+    "baseHitChance": 0.95,
+    "damageTable": {
+      "physical": 8
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "rage lunge",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 10,
+      "raw": 2
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.2
+      }
+    ]
+  },
+  {
+    "name": "savage cleave",
+    "manaCost": 15,
+    "targets": "dual",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 8
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.35
+      }
+    ]
+  },
+  {
+    "name": "war cry",
+    "manaCost": 15,
+    "targets": "area",
+    "baseHitChance": 0.9,
+    "damageTable": {},
+    "debuffNames": [
+      {
+        "name": "weaken",
+        "chance": 0.5
+      }
+    ]
+  },
+  {
+    "name": "hoof slam",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 7,
+      "raw": 3
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.25
+      }
+    ]
+  },
+  {
+    "name": "charge",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.8,
+    "damageTable": {
+      "physical": 12
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "whip strike",
+    "manaCost": 10,
+    "targets": "single",
+    "baseHitChance": 0.95,
+    "damageTable": {
+      "physical": 6
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.25
+      }
+    ]
+  },
+  {
+    "name": "arena rage",
+    "manaCost": 15,
+    "targets": "self",
+    "damageTable": {},
+    "buffNames": [
+      "frenzy"
+    ]
+  },
+  {
+    "name": "arena fury",
+    "manaCost": 20,
+    "targets": "self",
+    "damageTable": {},
+    "buffNames": [
+      "frenzy"
+    ]
+  },
+  {
+    "name": "double strike",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "hitsPerTurn": 2,
+    "damageTable": {
+      "physical": 6
+    }
+  },
+  {
+    "name": "death blow",
+    "manaCost": 30,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 14
+    },
+    "debuffNames": [
+      {
+        "name": "hemmorage",
+        "chance": 0.5
+      }
+    ]
+  },
+  {
+    "name": "shield bash",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 5,
+      "raw": 3
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "bash",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 6,
+      "raw": 2
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.35
+      }
+    ]
+  },
+  {
+    "name": "greatsword swing",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 13
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "bone smash",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 8,
+      "raw": 2
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "skeleton strike",
+    "manaCost": 10,
+    "targets": "single",
+    "baseHitChance": 0.95,
+    "damageTable": {
+      "physical": 7
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.2
+      }
+    ]
+  },
+  {
+    "name": "talon strike",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 9
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "scaleslash",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 9
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "hammer swing",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 12,
+      "raw": 2
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "ground slam",
+    "manaCost": 30,
+    "targets": "area",
+    "baseHitChance": 0.8,
+    "damageTable": {
+      "physical": 8,
+      "raw": 5
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.45
+      }
+    ]
+  },
+  {
+    "name": "spear thrust",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 10
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.25
+      }
+    ]
+  },
+  {
+    "name": "spin attack",
+    "manaCost": 20,
+    "targets": "dual",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 8
+    }
+  },
+  {
+    "name": "shotgun blast",
+    "manaCost": 30,
+    "targets": "single",
+    "baseHitChance": 0.8,
+    "damageTable": {
+      "physical": 14
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "rapid fire",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.7,
+    "hitsPerTurn": 4,
+    "damageTable": {
+      "physical": 5
+    }
+  },
+  {
+    "name": "monk kick",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 7,
+      "raw": 3
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "earth punch",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 8,
+      "raw": 4
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.35
+      }
+    ]
+  },
+  {
+    "name": "iaijutsu",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 12
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.45
+      }
+    ]
+  },
+  {
+    "name": "walking strike",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 9
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "resolve",
+    "manaCost": 20,
+    "targets": "self",
+    "damageTable": {},
+    "buffNames": [
+      "fortitude"
+    ]
+  },
+  {
+    "name": "blade flurry",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.75,
+    "hitsPerTurn": 3,
+    "damageTable": {
+      "physical": 6
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "nodachi sweep",
+    "manaCost": 25,
+    "targets": "dual",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 12
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.35
+      }
+    ]
+  },
+  {
+    "name": "nodachi cleave",
+    "manaCost": 30,
+    "targets": "dual",
+    "baseHitChance": 0.8,
+    "damageTable": {
+      "physical": 14
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "killing blow",
+    "manaCost": 45,
+    "targets": "single",
+    "baseHitChance": 0.8,
+    "damageTable": {
+      "physical": 18
+    },
+    "debuffNames": [
+      {
+        "name": "hemmorage",
+        "chance": 0.6
+      }
+    ]
+  },
+  {
+    "name": "iron dawn",
+    "manaCost": 30,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 10
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "legion charge",
+    "manaCost": 30,
+    "targets": "single",
+    "baseHitChance": 0.8,
+    "damageTable": {
+      "physical": 13
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "web trap",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {},
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.6
+      }
+    ]
+  },
+  {
+    "name": "web slam",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 7,
+      "raw": 3
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "earthquake",
+    "manaCost": 35,
+    "targets": "area",
+    "baseHitChance": 0.8,
+    "damageTable": {
+      "physical": 6,
+      "raw": 6
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.5
+      }
+    ]
+  },
+  {
+    "name": "acidic web",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "poison": 6
+    },
+    "debuffNames": [
+      {
+        "name": "poison",
+        "chance": 0.7
+      }
+    ]
+  },
+  {
+    "name": "acid spray",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.95,
+    "damageTable": {
+      "poison": 6
+    },
+    "debuffNames": [
+      {
+        "name": "poison",
+        "chance": 0.7
+      }
+    ]
+  },
+  {
+    "name": "spider dance",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.75,
+    "hitsPerTurn": 3,
+    "damageTable": {
+      "physical": 5
+    }
+  },
+  {
+    "name": "spider web",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {},
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.6
+      }
+    ]
+  },
+  {
+    "name": "venom breath",
+    "manaCost": 30,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "poison": 8
+    },
+    "debuffNames": [
+      {
+        "name": "poison",
+        "chance": 0.8
+      }
+    ]
+  },
+  {
+    "name": "toxic breath",
+    "manaCost": 30,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "poison": 8
+    },
+    "debuffNames": [
+      {
+        "name": "poison",
+        "chance": 0.8
+      }
+    ]
+  },
+  {
+    "name": "web tsunami",
+    "manaCost": 40,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 4,
+      "poison": 6
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "fireball",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 1.0,
+    "damageTable": {
+      "fire": 10
+    },
+    "debuffNames": [
+      {
+        "name": "burn",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "flame bolt",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 1.0,
+    "damageTable": {
+      "fire": 8
+    },
+    "debuffNames": [
+      {
+        "name": "burn",
+        "chance": 0.25
+      }
+    ]
+  },
+  {
+    "name": "flame wave",
+    "manaCost": 30,
+    "targets": "area",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "fire": 8
+    },
+    "debuffNames": [
+      {
+        "name": "burn",
+        "chance": 0.35
+      }
+    ]
+  },
+  {
+    "name": "inferno",
+    "manaCost": 45,
+    "targets": "area",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "fire": 14
+    },
+    "debuffNames": [
+      {
+        "name": "burn",
+        "chance": 0.5
+      }
+    ]
+  },
+  {
+    "name": "meteor swarm",
+    "manaCost": 60,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "fire": 16
+    },
+    "debuffNames": [
+      {
+        "name": "burn",
+        "chance": 0.5
+      }
+    ]
+  },
+  {
+    "name": "pyroclasm",
+    "manaCost": 70,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "fire": 18
+    },
+    "debuffNames": [
+      {
+        "name": "burn",
+        "chance": 0.6
+      }
+    ]
+  },
+  {
+    "name": "lightning bolt",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 1.0,
+    "damageTable": {
+      "lightning": 10
+    },
+    "debuffNames": [
+      {
+        "name": "shocked",
+        "chance": 0.35
+      }
+    ]
+  },
+  {
+    "name": "lightning storm",
+    "manaCost": 40,
+    "targets": "area",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "lightning": 9
+    },
+    "debuffNames": [
+      {
+        "name": "shocked",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "thunder storm",
+    "manaCost": 50,
+    "targets": "area",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "lightning": 13
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "wind blade",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.95,
+    "damageTable": {
+      "physical": 8
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.25
+      }
+    ]
+  },
+  {
+    "name": "gale force",
+    "manaCost": 30,
+    "targets": "area",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 8
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.25
+      }
+    ]
+  },
+  {
+    "name": "gale hurricane",
+    "manaCost": 45,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 12
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.35
+      }
+    ]
+  },
+  {
+    "name": "wind tornado",
+    "manaCost": 40,
+    "targets": "area",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 11
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "ice bolt",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 1.0,
+    "damageTable": {
+      "cold": 10
+    },
+    "debuffNames": [
+      {
+        "name": "chill",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "frozen blast",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.95,
+    "damageTable": {
+      "cold": 11
+    },
+    "debuffNames": [
+      {
+        "name": "chill",
+        "chance": 0.5
+      }
+    ]
+  },
+  {
+    "name": "frozen wave",
+    "manaCost": 35,
+    "targets": "area",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "cold": 9
+    },
+    "debuffNames": [
+      {
+        "name": "chill",
+        "chance": 0.5
+      }
+    ]
+  },
+  {
+    "name": "torrent",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.95,
+    "damageTable": {
+      "physical": 8
+    },
+    "debuffNames": [
+      {
+        "name": "chill",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "tsunami",
+    "manaCost": 45,
+    "targets": "area",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 10,
+      "cold": 4
+    },
+    "debuffNames": [
+      {
+        "name": "chill",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "water whip",
+    "manaCost": 15,
+    "targets": "single",
+    "baseHitChance": 0.95,
+    "damageTable": {
+      "physical": 7
+    },
+    "debuffNames": [
+      {
+        "name": "chill",
+        "chance": 0.25
+      }
+    ]
+  },
+  {
+    "name": "stone skin",
+    "manaCost": 20,
+    "targets": "self",
+    "damageTable": {},
+    "buffNames": [
+      "rock armor"
+    ]
+  },
+  {
+    "name": "stone fist",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 9,
+      "raw": 3
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "earth shatter",
+    "manaCost": 35,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 7,
+      "raw": 6
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "tectonic plate",
+    "manaCost": 50,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 9,
+      "raw": 8
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.45
+      }
+    ]
+  },
+  {
+    "name": "stone giant",
+    "manaCost": 40,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 12,
+      "raw": 5
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "soul rend",
+    "manaCost": 30,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "raw": 12
+    },
+    "debuffNames": [
+      {
+        "name": "lifesteal",
+        "chance": 0.5
+      }
+    ]
+  },
+  {
+    "name": "dark summon",
+    "manaCost": 35,
+    "damageTable": {},
+    "summonNames": [
+      "skeleton"
+    ]
+  },
+  {
+    "name": "soul drain",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "raw": 6
+    },
+    "debuffNames": [
+      {
+        "name": "lifesteal",
+        "chance": 0.5
+      },
+      {
+        "name": "dulled mind",
+        "chance": 0.35
+      }
+    ]
+  },
+  {
+    "name": "dark pact",
+    "manaCost": 30,
+    "damageTable": {},
+    "buffNames": [
+      "blood orb"
+    ]
+  },
+  {
+    "name": "blood writ",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "raw": 8
+    },
+    "debuffNames": [
+      {
+        "name": "necrotic wound",
+        "chance": 0.4
+      }
+    ]
+  },
+  {
+    "name": "shadow step",
+    "manaCost": 20,
+    "damageTable": {},
+    "buffNames": [
+      "shadow cover"
+    ]
+  },
+  {
+    "name": "sacrifice ritual",
+    "manaCost": 40,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "raw": 10
+    },
+    "debuffNames": [
+      {
+        "name": "lifesteal",
+        "chance": 0.6
+      }
+    ]
+  },
+  {
+    "name": "final pact",
+    "manaCost": 60,
+    "targets": "area",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "raw": 15
+    },
+    "debuffNames": [
+      {
+        "name": "necrotic wound",
+        "chance": 0.6
+      }
+    ]
+  },
+  {
+    "name": "summon samurai",
+    "manaCost": 40,
+    "damageTable": {},
+    "summonNames": [
+      "death knight"
+    ]
+  },
+  {
+    "name": "aerial strike",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.9,
+    "damageTable": {
+      "physical": 10
+    },
+    "debuffNames": [
+      {
+        "name": "bleed",
+        "chance": 0.3
+      }
+    ]
+  },
+  {
+    "name": "dive bomb",
+    "manaCost": 20,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 12
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.2
+      }
+    ]
+  },
+  {
+    "name": "berserk charge",
+    "manaCost": 25,
+    "targets": "single",
+    "baseHitChance": 0.85,
+    "damageTable": {
+      "physical": 11,
+      "raw": 2
+    },
+    "debuffNames": [
+      {
+        "name": "stun",
+        "chance": 0.25
+      }
+    ]
+  },
+  {
+    "name": "final cut",
+    "manaCost": 40,
+    "targets": "single",
+    "baseHitChance": 0.8,
+    "damageTable": {
+      "physical": 16
+    },
+    "debuffNames": [
+      {
+        "name": "hemmorage",
+        "chance": 0.55
+      }
+    ]
   }
 ]
-

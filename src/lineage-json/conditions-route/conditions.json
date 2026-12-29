@@ -102,7 +102,24 @@
     "effectAmount": [
       0.05
     ],
-    "icon": "skull_and_crossbones"
+    "icon": "skull_and_crossbones",
+    "isPoison": true
+  },
+  {
+    "name": "poisoned",
+    "style": "debuff",
+    "turns": 5,
+    "effect": [
+      "health damage"
+    ],
+    "effectStyle": [
+      "flat"
+    ],
+    "effectAmount": [
+      0
+    ],
+    "icon": "skull_and_crossbones",
+    "isPoison": true
   },
   {
     "name": "diseased",
@@ -240,7 +257,7 @@
     "effectAmount": [
       0.1
     ],
-    "icon": "holding_heart"
+    "icon": "head_trauma"
   },
   {
     "name": "guard",
@@ -285,7 +302,10 @@
     "effectAmount": [
       0.5
     ],
-    "icon": "shield"
+    "icon": "holy_shield",
+    "resistances": {
+      "holy": { "flat": 5 }
+    }
   },
   {
     "name": "frenzy",
@@ -330,7 +350,7 @@
     "effectAmount": [
       5
     ],
-    "icon": "glow_star"
+    "icon": "quickened_mind"
   },
   {
     "name": "greater quickened mind",
@@ -345,7 +365,7 @@
     "effectAmount": [
       50
     ],
-    "icon": "glow_star"
+    "icon": "quickened_mind"
   },
   {
     "name": "dulled mind",
@@ -390,7 +410,7 @@
     "effectAmount": [
       0.75
     ],
-    "icon": "pray_hands"
+    "icon": "overwhelming_glow"
   },
   {
     "name": "unending cure",
@@ -405,7 +425,7 @@
     "effectAmount": [
       50
     ],
-    "icon": "pray_hands"
+    "icon": "unending_cure"
   },
   {
     "name": "reflective bulwark",
@@ -420,7 +440,7 @@
     "effectAmount": [
       20
     ],
-    "icon": "pray_hands"
+    "icon": "reflective_bulwark"
   },
   {
     "name": "dance of daggers",
@@ -454,7 +474,7 @@
       500,
       5
     ],
-    "icon": "pray_hands"
+    "icon": "empowered_guarding"
   },
   {
     "name": "protection aura",
@@ -470,7 +490,12 @@
     "effectAmount": [
       75
     ],
-    "icon": "pray_hands"
+    "icon": "protection_aura",
+    "resistances": {
+      "fire": { "flat": 5 },
+      "cold": { "flat": 5 },
+      "lightning": { "flat": 5 }
+    }
   },
   {
     "name": "blood orb",
@@ -502,7 +527,7 @@
     "effectAmount": [
       null
     ],
-    "icon": "skull_and_crossbones"
+    "icon": "execute"
   },
   {
     "name": "shadow cover",
@@ -517,7 +542,7 @@
     "effectAmount": [
       0.75
     ],
-    "icon": "hollow_disk"
+    "icon": "shadow_cover"
   },
   {
     "name": "stone hands",
@@ -548,7 +573,7 @@
     "effectAmount": [
       10
     ],
-    "icon": "trap"
+    "icon": "rat_trap"
   },
   {
     "name": "bear trap",
@@ -580,7 +605,7 @@
     "effectAmount": [
       300
     ],
-    "icon": "trap"
+    "icon": "dragon_trap"
   },
   {
     "name": "enchanted quiver",
@@ -595,7 +620,7 @@
     "effectAmount": [
       5
     ],
-    "icon": "glow_star"
+    "icon": "enchanted_quiver"
   },
   {
     "name": "bone shield",
@@ -610,7 +635,7 @@
     "effectAmount": [
       15
     ],
-    "icon": "shield"
+    "icon": "bone_shield"
   },
   {
     "name": "stealth",
@@ -721,7 +746,8 @@
     "effectAmount": [
       0.1
     ],
-    "icon": "skull_and_crossbones"
+    "icon": "skull_and_crossbones",
+    "isPoison": true
   },
   {
     "name": "severe disease",
@@ -769,7 +795,7 @@
     "effectAmount": [
       0.5
     ],
-    "icon": "shield"
+    "icon": "broken_shield"
   },
   {
     "name": "silence",
@@ -784,7 +810,7 @@
     "effectAmount": [
       null
     ],
-    "icon": "blank"
+    "icon": "silence"
   },
   {
     "name": "weakened",
@@ -814,7 +840,7 @@
     "effectAmount": [
       0.5
     ],
-    "icon": "shield"
+    "icon": "projectile_suppression"
   },
   {
     "name": "projectile negation",
@@ -829,7 +855,7 @@
     "effectAmount": [
       0.9
     ],
-    "icon": "shield"
+    "icon": "projectile_negation"
   },
   {
     "name": "spell resistance",
@@ -844,7 +870,10 @@
     "effectAmount": [
       0.25
     ],
-    "icon": "magic_shield"
+    "icon": "magic_shield",
+    "resistances": {
+      "magic": { "flat": 10 }
+    }
   },
   {
     "name": "disease immunity",
@@ -859,7 +888,10 @@
     "effectAmount": [
       1.0
     ],
-    "icon": "viruses"
+    "icon": "disease_immunity",
+    "resistances": {
+      "poison": { "flat": 25, "mult": 0.25 }
+    }
   },
   {
     "name": "hard to see",
@@ -1048,7 +1080,10 @@
       0.15,
       0.15
     ],
-    "icon": "necrotic"
+    "icon": "necrotic",
+    "resistances": {
+      "holy": { "flat": -15 }
+    }
   },
   {
     "name": "death mark",
@@ -1063,7 +1098,15 @@
     "effectAmount": [
       0.15
     ],
-    "icon": "death_mark"
+    "icon": "death_mark",
+    "resistances": {
+      "fire": { "mult": -0.1 },
+      "cold": { "mult": -0.1 },
+      "lightning": { "mult": -0.1 },
+      "poison": { "mult": -0.1 },
+      "holy": { "mult": -0.1 },
+      "magic": { "mult": -0.1 }
+    }
   }
 ]
 

@@ -41,7 +41,7 @@
   {
     "name": "steel helmet",
     "baseValue": 5000,
-    "icon": "Iron_Helmet",
+    "icon": "Steel_Helmet",
     "slot": "head",
     "stats": {
       "armor": 10.0
@@ -53,7 +53,7 @@
   {
     "name": "barbarian king headgear",
     "baseValue": 10000,
-    "icon": "Leather_Helmet",
+    "icon": "Barbarian_King_Helmet",
     "slot": "head",
     "stats": {
       "armor": 8.0,
@@ -66,7 +66,7 @@
   {
     "name": "knight's helm",
     "baseValue": 15000,
-    "icon": "Iron_Helmet",
+    "icon": "Knight_Helmet",
     "slot": "head",
     "stats": {
       "armor": 12.0
@@ -78,7 +78,7 @@
   {
     "name": "crusader's helm",
     "baseValue": 75000,
-    "icon": "Helm",
+    "icon": "Crusader_Helmet",
     "slot": "head",
     "stats": {
       "armor": 15.0,
@@ -93,7 +93,7 @@
   {
     "name": "helm of fortune",
     "baseValue": 225000,
-    "icon": "Helm",
+    "icon": "Fortune_Helmet",
     "slot": "head",
     "stats": {
       "armor": 25.0
@@ -105,7 +105,7 @@
   {
     "name": "kingsman helm",
     "baseValue": 550000,
-    "icon": "Helm",
+    "icon": "Kingsman_Helmet",
     "slot": "head",
     "stats": {
       "armor": 22.0,

@@ -19,6 +19,26 @@
     "price": 20,
     "icon": "potion",
     "description": "reduces the users age by 1 year"
+  },
+  {
+    "id": 4,
+    "name": "elixir of renewal",
+    "price": 25,
+    "icon": "regen",
+    "description": "fully restores health, mana, and sanity"
+  },
+  {
+    "id": 5,
+    "name": "bag of gold",
+    "price": 15,
+    "icon": "coins",
+    "description": "grants 500 gold coins"
+  },
+  {
+    "id": 6,
+    "name": "scroll of mastery",
+    "price": 40,
+    "icon": "wand",
+    "description": "grants 3 skill points"
   }
 ]
-

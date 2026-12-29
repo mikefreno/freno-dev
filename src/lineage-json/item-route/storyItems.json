@@ -1,21 +1,68 @@
 [
   {
     "name": "the deed to the whispering raven inn",
-    "icon": "Scroll",
+    "icon": "Raven_Inn_Deed",
     "description": "<Font>Cursive</Font>**Holding this deed means The Whispering Raven Inn is yours, but you will need to repair the property before it can serve patrons**\n*The parchment is stained with dark splotches, its edges frayed and torn. On the back on the deed there are scribles The handwriting becomes increasingly erratic as it progresses.*\n\nTo those who would judge me,\n\nI, Alaric Shadowmere, once proprietor of the Whispering Raven Inn, pen this final testament. Let it serve as both confession and vindication for the deeds that have brought me to this wretched state.\n\nFor years, I welcomed weary travelers, offering respite from the horrors that roam our blighted lands. But with each passing season, I bore witness to the futility of it all. The weak perish, the strong exploit, and death claims us all in the end.\n\nIt was then that the whispers began. The ancient tomes hidden beneath the floorboards of my cellar spoke of power beyond mortal ken. They promised a way to conquer death itself, to build an army that would never tire, never falter.\n\nAnd so, I began my great work.\n\nEach patron who crossed my threshold became more than a guest – they became raw material for my grand design. Their flesh, their bones, their very essence – all repurposed in service of a greater cause.\n\nDo you not see the beauty in it? The drunkard who squandered his life now stands eternal guard. The abusive merchant now toils without rest or reward. I have given them purpose beyond their petty lives!\n\n<em>But the FOOLS outside do not understand!</em>\n\nThey call me <em>monster, madman, murderer.</em> They cannot comprehend the magnitude of my vision.\n\nAs I write this, I hear them coming. The villagers, the so-called heroes, all clamoring for my head. Let them come. My children – my beautiful, rotting children – will greet them.\n\nAnd should I fall, know this: Death is but a doorway. I have peered beyond its threshold, and I fear it no longer. In time, you too will understand the gift I offered this miserable world.\n\nMay He embrace us all.\n\n*The signature at the bottom is a smeared, illegible scrawl*",
     "baseValue": -1
   },
   {
     "name": "head of goblin shaman",
-    "icon": "Skull",
+    "icon": "Goblin_Shaman_Trophy",
     "description": "*Stick it on a spike to ward off other Goblin tribes, and confer safety to a trade route*\n\n",
     "baseValue": -1
   },
   {
     "name": "broken seal contract",
-    "icon": "Paper",
+    "icon": "Broken_Seal_Contract",
     "description": "<Font>Cursive</Font>*A weathered piece of parchment sealed with black wax bearing a bleeding sun. The edges are singed as if exposed to intense heat.*\n\nBy acceptance of payment in gold, the undersigned hereby commits to the procurement and delivery of specimens matching the following criteria:\n\n- Aged 12 and over.\n\n- Weight of 7.5 stone or greater.\n\nHE requires these specimens intact and breathing. The method of acquisition is at your discretion, though discretion itself is paramount. Those who draw undue attention will find their own names added to HIS ledger.\n\nPayment will be rendered upon delivery to the Blood Eye Gate. Additional compensation will be provided for specimens of exceptional quality.\n\nFailure to deliver will result in the forfeiture of not only payment but also that which you hold most precious.\n\n*The signature appears to be written in a script that hurts the eyes to look upon directly*",
+    "baseValue": -1
+  },
+  {
+    "name": "rogue magi fortress",
+    "icon": "Magi_Fortress_Writ",
+    "description": "<Font>Cursive</Font>A writ of seizure issued by the Magi Council after the elemental sects fractured. The seal is broken on one side — the fire sect refused to sign.\n\n*A note from the Council Archivist is scrawled in the margin: \"If the fire mages won't vacate, find someone who can make them.\"*",
+    "baseValue": -1
+  },
+  {
+    "name": "infested mine",
+    "icon": "Infested_Mine_Charter",
+    "description": "<Font>Cursive</Font>A royal mining charter with the wax still intact. The back is covered in fresh spider silk that clings to the parchment like a shroud.\n\n*The charter grants exclusive rights to the iron deposits beneath the old forest. The previous holder's name is scratched out — a single word replaces it: \"Deceased.\"*",
+    "baseValue": -1
+  },
+  {
+    "name": "cleared dark forest",
+    "icon": "Forest_Release",
+    "description": "<Font>Cursive</Font>A forestry commission's release form stamped with the royal seal. The notary's mark is pressed over a gryphon feather fused into the parchment.\n\n*The form certifies that the Dark Forest has been pacified and its land is now available for settlement. The effective date is blank — fill it in when you're ready.*",
+    "baseValue": -1
+  },
+  {
+    "name": "the black ledger",
+    "icon": "Black_Ledger",
+    "description": "<Font>Cursive</Font>A leather-bound ledger with names crossed out in dried blood. The first page is dated one year before the bandit raids began. The last entry is your own name, written in a shaking hand.\n\n*Between the pages is a pressed black feather. The ink changes to a deep crimson halfway through, as though the writer ran out of ordinary ink and found another source.*",
+    "baseValue": -1
+  },
+  {
+    "name": "the contractor's head",
+    "icon": "Contractor_Trophy",
+    "description": "<Font>Cursive</Font>Iron-blue, preserved by the same sorcery that animated the Specimens. The face still wears the ronin's clan mask. You recognise the crest on the mask from ronin's redoubt.\n\n*Beneath the mask, the dead mouth is curved into the smallest of smiles — as though Kōtetsu Moses, freed at last from the bleeding sun, thanked you for letting him rest. The contract is void. The dawn, for once, is yours.*",
+    "baseValue": -1
+  },
+  {
+    "name": "the bleeding sun sigil",
+    "icon": "Bleeding_Sun_Left",
+    "description": "<Font>Cursive</Font>A black-iron disc stamped with a sun whose rays are drops of blood. The left half is intact; the right half is broken along a clean vertical line.\n\n*The metal is cold to the touch. On the broken edge you can see the faint impression of a second half — an identical disc waiting to be found.*",
+    "baseValue": -1
+  },
+  {
+    "name": "second bleeding sun sigil",
+    "icon": "Bleeding_Sun_Right",
+    "description": "<Font>Cursive</Font>The matching right half of the bleeding sun disc. Etched on the back is a single name: *Kōtetsu*.\n\n*When held together with the first half, the sun is restored — whole and terrible. The name is the ronin lord's own, the man behind the contract.*",
+    "baseValue": -1
+  },
+  {
+    "name": "ronin's confession",
+    "icon": "Ronin_Confession",
+    "description": "<Font>Cursive</Font>A letter in a ronin's hand: 'I sold my clan to He in exchange for a life that does not end. The bleeding sun was His promise. I have learned — it is also His chain.'\n\n*The paper is brittle and stained. Written at the cliff edge, in the last moments before the fall.*",
     "baseValue": -1
   }
 ]
-

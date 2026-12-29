@@ -83,7 +83,7 @@
   {
     "name": "rouge magi's vestment",
     "baseValue": 47500,
-    "icon": "Robes_3",
+    "icon": "Rogue_Magi_Vestment",
     "slot": "body",
     "stats": {
       "armor": 16,
@@ -97,7 +97,7 @@
   {
     "name": "war mage's vestment",
     "baseValue": 95000,
-    "icon": "Robes_3",
+    "icon": "War_Mage_Vestment",
     "slot": "body",
     "stats": {
       "armor": 28,
@@ -113,7 +113,7 @@
   {
     "name": "ancient silks",
     "baseValue": 200000,
-    "icon": "Robes_3",
+    "icon": "Ancient_Silks",
     "slot": "body",
     "stats": {
       "mana": 400,
@@ -126,7 +126,7 @@
   {
     "name": "arch-mage's robes",
     "baseValue": 450000,
-    "icon": "Robes_3",
+    "icon": "Archmage_Robes",
     "slot": "body",
     "stats": {
       "armor": 25,

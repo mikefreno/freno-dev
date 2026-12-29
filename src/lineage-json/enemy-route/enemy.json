@@ -20,7 +20,7 @@
       {
         "item": "stick",
         "itemType": "melee",
-        "chance": 1.0
+        "chance": 1
       },
       {
         "item": "big stick",
@@ -168,7 +168,7 @@
       {
         "item": "dagger",
         "itemType": "melee",
-        "chance": 0.10
+        "chance": 0.1
       }
     ],
     "armorValue": 10,
@@ -349,6 +349,54 @@
       "maximum": 65
     },
     "armorValue": 10
+  },
+  {
+    "name": "goblin mage",
+    "sprite": "goblin_mage",
+    "beingType": "demi-human",
+    "sanity": 15,
+    "healthRange": {
+      "minimum": 40,
+      "maximum": 55
+    },
+    "mana": {
+      "maximum": 80,
+      "regen": 6
+    },
+    "baseResistanceTable": {
+      "fire": 15,
+      "physical": 5,
+      "cold": -10
+    },
+    "baseDamageTable": {
+      "magic": 4,
+      "fire": 2
+    },
+    "attackStrings": [
+      "pulse",
+      "fire bolt"
+    ],
+    "animationStrings": {
+      "pulse": "attack_1",
+      "fire bolt": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spell scroll",
+        "itemType": "junk",
+        "chance": 0.8
+      },
+      {
+        "item": "goblin ear",
+        "itemType": "junk",
+        "chance": 0.6
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 50,
+      "maximum": 80
+    },
+    "armorValue": 5
   },
   {
     "name": "warg",
@@ -803,10 +851,12 @@
       "physical": 25
     },
     "attackStrings": [
-      "bite"
+      "bite",
+      "web trap"
     ],
     "animationStrings": {
-      "bite": "attack_1"
+      "bite": "attack_1",
+      "web trap": "attack_1"
     },
     "drops": [],
     "goldDropRange": {
@@ -838,10 +888,12 @@
       "poison": 20
     },
     "attackStrings": [
-      "venomous bite"
+      "venomous bite",
+      "acid spray"
     ],
     "animationStrings": {
-      "venomous bite": "attack_1"
+      "venomous bite": "attack_1",
+      "acid spray": "attack_1"
     },
     "drops": [],
     "goldDropRange": {
@@ -986,11 +1038,13 @@
     },
     "attackStrings": [
       "serrate",
-      "stab"
+      "stab",
+      "shield bash"
     ],
     "animationStrings": {
       "serrate": "attack_1",
-      "stab": "attack_1"
+      "stab": "attack_1",
+      "shield bash": "attack_1"
     },
     "drops": [],
     "goldDropRange": {
@@ -1021,11 +1075,15 @@
     },
     "attackStrings": [
       "stab",
-      "pierce"
+      "pierce",
+      "arena rage",
+      "cleave"
     ],
     "animationStrings": {
       "stab": "attack_1",
-      "pierce": "attack_1"
+      "pierce": "attack_1",
+      "arena rage": "idle",
+      "cleave": "attack_1"
     },
     "drops": [],
     "goldDropRange": {
@@ -1059,11 +1117,13 @@
     },
     "attackStrings": [
       "stab",
-      "pierce"
+      "pierce",
+      "scaleslash"
     ],
     "animationStrings": {
       "stab": "attack_1",
-      "pierce": "attack_1"
+      "pierce": "attack_1",
+      "scaleslash": "attack_1"
     },
     "drops": [],
     "goldDropRange": {
@@ -1107,6 +1167,2317 @@
       "maximum": 200
     },
     "armorValue": 20
+  },
+  {
+    "name": "goblin (Elite)",
+    "beingType": "demi-human",
+    "sprite": "goblin",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      }
+    ],
+    "healthRange": {
+      "minimum": 80,
+      "maximum": 120
+    },
+    "baseResistanceTable": {
+      "physical": 10,
+      "poison": 20,
+      "fire": -10
+    },
+    "baseDamageTable": {
+      "physical": 5
+    },
+    "attackStrings": [
+      "vicious stab",
+      "rage lunge"
+    ],
+    "animationStrings": {
+      "vicious stab": "attack_1",
+      "rage lunge": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "goblin ear",
+        "itemType": "junk",
+        "chance": 0.85
+      },
+      {
+        "item": "poison dart",
+        "itemType": "ingredient",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 25,
+      "maximum": 40
+    }
+  },
+  {
+    "name": "bandit (Elite)",
+    "beingType": "human",
+    "sprite": "bandit_heavy",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.6
+      }
+    ],
+    "healthRange": {
+      "minimum": 120,
+      "maximum": 180
+    },
+    "baseResistanceTable": {
+      "physical": 20,
+      "holy": -30
+    },
+    "baseDamageTable": {
+      "physical": 7
+    },
+    "attackStrings": [
+      "savage cleave",
+      "war cry"
+    ],
+    "animationStrings": {
+      "savage cleave": "attack_1",
+      "war cry": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "bandit coin",
+        "itemType": "junk",
+        "chance": 0.75
+      },
+      {
+        "item": "rusty dagger",
+        "itemType": "melee",
+        "chance": 0.15
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 40,
+      "maximum": 60
+    }
+  },
+  {
+    "name": "centaur (Elite)",
+    "beingType": "demi-human",
+    "sprite": "centaur",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.7
+      }
+    ],
+    "healthRange": {
+      "minimum": 250,
+      "maximum": 350
+    },
+    "baseResistanceTable": {
+      "physical": 30,
+      "holy": -40,
+      "cold": -20
+    },
+    "baseDamageTable": {
+      "physical": 12
+    },
+    "attackStrings": [
+      "hoof slam",
+      "charge",
+      "whip strike"
+    ],
+    "animationStrings": {
+      "hoof slam": "attack_1",
+      "charge": "attack_2",
+      "whip strike": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "antler",
+        "itemType": "ingredient",
+        "chance": 0.6
+      },
+      {
+        "item": "centaur hide",
+        "itemType": "junk",
+        "chance": 0.5
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 80,
+      "maximum": 120
+    }
+  },
+  {
+    "name": "gladiator (Elite)",
+    "beingType": "human",
+    "sprite": "gladiator_longsword",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.8
+      }
+    ],
+    "healthRange": {
+      "minimum": 300,
+      "maximum": 450
+    },
+    "baseResistanceTable": {
+      "physical": 40,
+      "holy": -50
+    },
+    "baseDamageTable": {
+      "physical": 15
+    },
+    "attackStrings": [
+      "arena rage",
+      "double strike",
+      "death blow"
+    ],
+    "animationStrings": {
+      "arena rage": "attack_1",
+      "double strike": "attack_2",
+      "death blow": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "gladiator token",
+        "itemType": "junk",
+        "chance": 0.7
+      },
+      {
+        "item": "battle axe",
+        "itemType": "melee",
+        "chance": 0.2
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 100,
+      "maximum": 150
+    }
+  },
+  {
+    "name": "necromancer (Elite)",
+    "beingType": "human",
+    "sprite": "necromancer",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ],
+    "healthRange": {
+      "minimum": 200,
+      "maximum": 300
+    },
+    "mana": {
+      "maximum": 120,
+      "regen": 10
+    },
+    "baseResistanceTable": {
+      "physical": 25,
+      "poison": 40,
+      "holy": -70,
+      "cold": -30
+    },
+    "baseDamageTable": {
+      "physical": 8,
+      "magic": 6
+    },
+    "attackStrings": [
+      "soul rend",
+      "dark summon",
+      "life drain"
+    ],
+    "animationStrings": {
+      "soul rend": "attack_1",
+      "dark summon": "attack_2",
+      "life drain": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "necrotic shard",
+        "itemType": "ingredient",
+        "chance": 0.65
+      },
+      {
+        "item": "bone amulet",
+        "itemType": "junk",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 90,
+      "maximum": 130
+    }
+  },
+  {
+    "name": "spider (Elite)",
+    "beingType": "beast",
+    "sprite": "spider_demon_small",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ],
+    "healthRange": {
+      "minimum": 60,
+      "maximum": 80
+    },
+    "mana": {
+      "maximum": 50,
+      "regen": 10
+    },
+    "baseResistanceTable": {
+      "poison": 75,
+      "cold": -10,
+      "lightning": -10,
+      "fire": -10
+    },
+    "baseDamageTable": {
+      "physical": 25
+    },
+    "attackStrings": [
+      "venomous bite",
+      "web trap"
+    ],
+    "animationStrings": {
+      "venomous bite": "attack_1",
+      "web trap": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spider silk",
+        "itemType": "ingredient",
+        "chance": 0.6
+      },
+      {
+        "item": "spider claw",
+        "itemType": "junk",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 50,
+      "maximum": 70
+    }
+  },
+  {
+    "name": "venomous spider (Elite)",
+    "beingType": "beast",
+    "sprite": "spider_default_small",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ],
+    "healthRange": {
+      "minimum": 75,
+      "maximum": 100
+    },
+    "mana": {
+      "maximum": 60,
+      "regen": 10
+    },
+    "baseResistanceTable": {
+      "poison": 100,
+      "cold": -15,
+      "lightning": -15,
+      "fire": -15
+    },
+    "baseDamageTable": {
+      "physical": 20,
+      "poison": 25
+    },
+    "attackStrings": [
+      "venomous bite",
+      "acid spray"
+    ],
+    "animationStrings": {
+      "venomous bite": "attack_1",
+      "acid spray": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "venom sac",
+        "itemType": "ingredient",
+        "chance": 0.5
+      },
+      {
+        "item": "spider fang",
+        "itemType": "ingredient",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 60,
+      "maximum": 85
+    }
+  },
+  {
+    "name": "giant spider (Elite)",
+    "beingType": "beast",
+    "sprite": "spider_demon",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.8
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.8
+      }
+    ],
+    "healthRange": {
+      "minimum": 250,
+      "maximum": 350
+    },
+    "mana": {
+      "maximum": 80,
+      "regen": 15
+    },
+    "baseResistanceTable": {
+      "poison": 75,
+      "cold": -20,
+      "lightning": -20,
+      "fire": -20
+    },
+    "baseDamageTable": {
+      "physical": 45
+    },
+    "attackStrings": [
+      "web slam",
+      "venomous bite",
+      "earthquake"
+    ],
+    "animationStrings": {
+      "web slam": "attack_1",
+      "venomous bite": "attack_2",
+      "earthquake": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "giant spider claw",
+        "itemType": "junk",
+        "chance": 0.6
+      },
+      {
+        "item": "spider essence",
+        "itemType": "ingredient",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 100,
+      "maximum": 150
+    }
+  },
+  {
+    "name": "giant venomous spider (Elite)",
+    "beingType": "beast",
+    "sprite": "spider_default",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 2
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.9
+      }
+    ],
+    "healthRange": {
+      "minimum": 350,
+      "maximum": 500
+    },
+    "mana": {
+      "maximum": 100,
+      "regen": 20
+    },
+    "baseResistanceTable": {
+      "poison": 100,
+      "cold": -30,
+      "lightning": -30,
+      "fire": -30
+    },
+    "baseDamageTable": {
+      "physical": 50,
+      "poison": 35
+    },
+    "attackStrings": [
+      "venomous bite",
+      "acidic web",
+      "spider dance"
+    ],
+    "animationStrings": {
+      "venomous bite": "attack_1",
+      "acidic web": "attack_2",
+      "spider dance": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "brood egg",
+        "itemType": "junk",
+        "chance": 0.5
+      },
+      {
+        "item": "pure venom",
+        "itemType": "ingredient",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 150,
+      "maximum": 250
+    }
+  },
+  {
+    "name": "satyr (Elite)",
+    "beingType": "demi-human",
+    "sprite": "satyr",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ],
+    "healthRange": {
+      "minimum": 200,
+      "maximum": 280
+    },
+    "mana": {
+      "maximum": 60,
+      "regen": 15
+    },
+    "baseResistanceTable": {
+      "physical": 40,
+      "cold": -25,
+      "poison": 10,
+      "holy": 75
+    },
+    "baseDamageTable": {
+      "physical": 25,
+      "poison": 30,
+      "magic": 15
+    },
+    "attackStrings": [
+      "poisoned shot",
+      "maddening shot",
+      "berserk charge"
+    ],
+    "animationStrings": {
+      "poisoned shot": "attack_1",
+      "maddening shot": "attack_2",
+      "berserk charge": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "satyr horn",
+        "itemType": "ingredient",
+        "chance": 0.5
+      },
+      {
+        "item": "flesh shard",
+        "itemType": "junk",
+        "chance": 0.6
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 80,
+      "maximum": 120
+    }
+  },
+  {
+    "name": "harpy (Elite)",
+    "beingType": "demi-human",
+    "sprite": "harpy",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.8
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.8
+      }
+    ],
+    "healthRange": {
+      "minimum": 200,
+      "maximum": 280
+    },
+    "mana": {
+      "maximum": 60,
+      "regen": 15
+    },
+    "baseResistanceTable": {
+      "physical": 40,
+      "cold": -25,
+      "lightning": -40
+    },
+    "baseDamageTable": {
+      "physical": 70
+    },
+    "attackStrings": [
+      "gust",
+      "dive",
+      "aerial strike"
+    ],
+    "animationStrings": {
+      "gust": "attack_1",
+      "dive": "attack_2",
+      "aerial strike": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "harpy feather",
+        "itemType": "junk",
+        "chance": 0.7
+      },
+      {
+        "item": "bird egg",
+        "itemType": "ingredient",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 80,
+      "maximum": 120
+    }
+  },
+  {
+    "name": "legionnaire (Elite)",
+    "beingType": "human",
+    "sprite": "gladiator_shortsword",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.8
+      }
+    ],
+    "healthRange": {
+      "minimum": 300,
+      "maximum": 420
+    },
+    "mana": {
+      "maximum": 50,
+      "regen": 10
+    },
+    "baseResistanceTable": {
+      "physical": 50,
+      "cold": -15,
+      "poison": -15,
+      "lightning": -15
+    },
+    "baseDamageTable": {
+      "physical": 75
+    },
+    "attackStrings": [
+      "serrate",
+      "stab",
+      "shield bash"
+    ],
+    "animationStrings": {
+      "serrate": "attack_1",
+      "stab": "attack_2",
+      "shield bash": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "legion shard",
+        "itemType": "junk",
+        "chance": 0.6
+      },
+      {
+        "item": "iron gauntlet",
+        "itemType": "melee",
+        "chance": 0.2
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 100,
+      "maximum": 150
+    },
+    "armorValue": 60
+  },
+  {
+    "name": "lizardman (Elite)",
+    "beingType": "human",
+    "sprite": "lizardman",
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ],
+    "healthRange": {
+      "minimum": 300,
+      "maximum": 420
+    },
+    "mana": {
+      "maximum": 50,
+      "regen": 12
+    },
+    "baseResistanceTable": {
+      "physical": 20,
+      "poison": 30,
+      "cold": 30,
+      "fire": 30
+    },
+    "baseDamageTable": {
+      "physical": 70,
+      "fire": 35
+    },
+    "attackStrings": [
+      "stab",
+      "pierce",
+      "scaleslash"
+    ],
+    "animationStrings": {
+      "stab": "attack_1",
+      "pierce": "attack_2",
+      "scaleslash": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "lizard scale",
+        "itemType": "ingredient",
+        "chance": 0.6
+      },
+      {
+        "item": "toxic gland",
+        "itemType": "ingredient",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 100,
+      "maximum": 150
+    },
+    "armorValue": 30
+  },
+  {
+    "name": "giant rat (Elite)",
+    "beingType": "beast",
+    "sprite": "rat",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 50,
+      "maximum": 70
+    },
+    "mana": {
+      "maximum": 30,
+      "regen": 5
+    },
+    "baseResistanceTable": {
+      "physical": 5,
+      "poison": 10,
+      "fire": -5
+    },
+    "baseDamageTable": {
+      "physical": 2
+    },
+    "attackStrings": [
+      "bite",
+      "claw"
+    ],
+    "animationStrings": {
+      "bite": "attack_1",
+      "claw": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "patch of hair",
+        "itemType": "junk",
+        "chance": 0.85
+      },
+      {
+        "item": "rat tail",
+        "itemType": "ingredient",
+        "chance": 0.5
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 10,
+      "maximum": 20
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      }
+    ]
+  },
+  {
+    "name": "bat (Elite)",
+    "sprite": "bat",
+    "beingType": "beast",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 25,
+      "maximum": 35
+    },
+    "mana": {
+      "maximum": 30,
+      "regen": 5
+    },
+    "baseResistanceTable": {
+      "physical": 0,
+      "poison": 10,
+      "fire": -10,
+      "lightning": -20
+    },
+    "baseDamageTable": {
+      "physical": 3
+    },
+    "attackStrings": [
+      "bite",
+      "dive bomb"
+    ],
+    "animationStrings": {
+      "bite": "attack_1",
+      "dive bomb": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "bat wing",
+        "itemType": "ingredient",
+        "chance": 0.7
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 5,
+      "maximum": 10
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      }
+    ]
+  },
+  {
+    "name": "zombie (Elite)",
+    "sprite": "zombie",
+    "beingType": "undead",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 140,
+      "maximum": 180
+    },
+    "mana": {
+      "maximum": 50,
+      "regen": 5
+    },
+    "baseResistanceTable": {
+      "physical": 15,
+      "poison": 75,
+      "fire": 15,
+      "cold": 15,
+      "holy": -50
+    },
+    "baseDamageTable": {
+      "physical": 8
+    },
+    "attackStrings": [
+      "grab",
+      "zombie bite"
+    ],
+    "animationStrings": {
+      "grab": "attack_1",
+      "zombie bite": "attack_1"
+    },
+    "drops": [
+      {
+        "item": "chunk of flesh",
+        "itemType": "junk",
+        "chance": 0.75
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 120,
+      "maximum": 180
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.6
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "skeleton (Elite)",
+    "sprite": "skeleton",
+    "beingType": "undead",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 120,
+      "maximum": 160
+    },
+    "mana": {
+      "maximum": 40,
+      "regen": 3
+    },
+    "baseResistanceTable": {
+      "physical": 10,
+      "holy": -30
+    },
+    "baseDamageTable": {
+      "physical": 6
+    },
+    "attackStrings": [
+      "bone smash",
+      "skeleton strike"
+    ],
+    "animationStrings": {
+      "bone smash": "attack_1",
+      "skeleton strike": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "bone",
+        "itemType": "ingredient",
+        "chance": 0.8
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 30,
+      "maximum": 50
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "bandit heavy (Elite)",
+    "sprite": "bandit_heavy",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 180,
+      "maximum": 240
+    },
+    "mana": {
+      "maximum": 45,
+      "regen": 3
+    },
+    "baseResistanceTable": {
+      "physical": 15,
+      "holy": -20
+    },
+    "baseDamageTable": {
+      "physical": 8
+    },
+    "attackStrings": [
+      "heavy swing",
+      "bash"
+    ],
+    "animationStrings": {
+      "heavy swing": "attack_1",
+      "bash": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "bandit coin",
+        "itemType": "junk",
+        "chance": 0.7
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 60,
+      "maximum": 100
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.6
+      }
+    ]
+  },
+  {
+    "name": "gryphon (Elite)",
+    "sprite": "gryphon",
+    "beingType": "beast",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 350,
+      "maximum": 450
+    },
+    "mana": {
+      "maximum": 80,
+      "regen": 6
+    },
+    "baseResistanceTable": {
+      "physical": 10,
+      "fire": -20
+    },
+    "baseDamageTable": {
+      "physical": 13
+    },
+    "attackStrings": [
+      "talon strike",
+      "wing buffet"
+    ],
+    "animationStrings": {
+      "talon strike": "attack_1",
+      "wing buffet": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "gryphon claw",
+        "itemType": "ingredient",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 200,
+      "maximum": 350
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.7
+      },
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      }
+    ]
+  },
+  {
+    "name": "mimic (Elite)",
+    "sprite": "mimic",
+    "beingType": "beast",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 250,
+      "maximum": 320
+    },
+    "mana": {
+      "maximum": 40,
+      "regen": 3
+    },
+    "baseResistanceTable": {
+      "physical": 15,
+      "magic": -10
+    },
+    "baseDamageTable": {
+      "physical": 10
+    },
+    "attackStrings": [
+      "grab",
+      "bite"
+    ],
+    "animationStrings": {
+      "grab": "attack_1",
+      "bite": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "mimic scale",
+        "itemType": "junk",
+        "chance": 0.5
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 100,
+      "maximum": 180
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "huge knight (Elite)",
+    "sprite": "huge_knight",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 300,
+      "maximum": 400
+    },
+    "mana": {
+      "maximum": 60,
+      "regen": 4
+    },
+    "baseResistanceTable": {
+      "physical": 20,
+      "holy": -15
+    },
+    "baseDamageTable": {
+      "physical": 12
+    },
+    "attackStrings": [
+      "greatsword swing",
+      "shield bash"
+    ],
+    "animationStrings": {
+      "greatsword swing": "attack_1",
+      "shield bash": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "gold coin",
+        "itemType": "junk",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 150,
+      "maximum": 280
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.7
+      }
+    ]
+  },
+  {
+    "name": "novice fire mage (Elite)",
+    "sprite": "wizard_redblack",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 100,
+      "maximum": 140
+    },
+    "mana": {
+      "maximum": 80,
+      "regen": 6
+    },
+    "baseResistanceTable": {
+      "fire": -15
+    },
+    "baseDamageTable": {
+      "physical": 5
+    },
+    "attackStrings": [
+      "fireball",
+      "flame bolt"
+    ],
+    "animationStrings": {
+      "fireball": "attack_1",
+      "flame bolt": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spell scroll",
+        "itemType": "junk",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 40,
+      "maximum": 70
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      }
+    ]
+  },
+  {
+    "name": "novice air mage (Elite)",
+    "sprite": "wizard_gray",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 90,
+      "maximum": 120
+    },
+    "mana": {
+      "maximum": 75,
+      "regen": 6
+    },
+    "baseResistanceTable": {
+      "lightning": -15
+    },
+    "baseDamageTable": {
+      "physical": 4
+    },
+    "attackStrings": [
+      "lightning bolt",
+      "wind blade"
+    ],
+    "animationStrings": {
+      "lightning bolt": "attack_1",
+      "wind blade": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spell scroll",
+        "itemType": "junk",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 35,
+      "maximum": 60
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      }
+    ]
+  },
+  {
+    "name": "novice water mage (Elite)",
+    "sprite": "wizard_blue",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 95,
+      "maximum": 130
+    },
+    "mana": {
+      "maximum": 75,
+      "regen": 6
+    },
+    "baseResistanceTable": {
+      "cold": -15
+    },
+    "baseDamageTable": {
+      "physical": 4
+    },
+    "attackStrings": [
+      "ice bolt",
+      "water whip"
+    ],
+    "animationStrings": {
+      "ice bolt": "attack_1",
+      "water whip": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spell scroll",
+        "itemType": "junk",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 35,
+      "maximum": 60
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      }
+    ]
+  },
+  {
+    "name": "novice earth mage (Elite)",
+    "sprite": "wizard_earthen",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 100,
+      "maximum": 135
+    },
+    "mana": {
+      "maximum": 75,
+      "regen": 6
+    },
+    "baseResistanceTable": {
+      "physical": -10
+    },
+    "baseDamageTable": {
+      "physical": 4
+    },
+    "attackStrings": [
+      "earthquake",
+      "stone skin"
+    ],
+    "animationStrings": {
+      "earthquake": "attack_1",
+      "stone skin": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spell scroll",
+        "itemType": "junk",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 35,
+      "maximum": 60
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.4
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.4
+      }
+    ]
+  },
+  {
+    "name": "adept air mage (Elite)",
+    "sprite": "wizard_gray",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 160,
+      "maximum": 210
+    },
+    "mana": {
+      "maximum": 100,
+      "regen": 8
+    },
+    "baseResistanceTable": {
+      "lightning": -10
+    },
+    "baseDamageTable": {
+      "physical": 7
+    },
+    "attackStrings": [
+      "lightning storm",
+      "gale force"
+    ],
+    "animationStrings": {
+      "lightning storm": "attack_1",
+      "gale force": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spell scroll",
+        "itemType": "junk",
+        "chance": 0.5
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 80,
+      "maximum": 140
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      }
+    ]
+  },
+  {
+    "name": "adept water mage (Elite)",
+    "sprite": "wizard_blue",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 150,
+      "maximum": 200
+    },
+    "mana": {
+      "maximum": 100,
+      "regen": 8
+    },
+    "baseResistanceTable": {
+      "cold": -10
+    },
+    "baseDamageTable": {
+      "physical": 7
+    },
+    "attackStrings": [
+      "frozen blast",
+      "torrent"
+    ],
+    "animationStrings": {
+      "frozen blast": "attack_1",
+      "torrent": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spell scroll",
+        "itemType": "junk",
+        "chance": 0.5
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 75,
+      "maximum": 130
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      }
+    ]
+  },
+  {
+    "name": "adept fire mage (Elite)",
+    "sprite": "wizard_redblack",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 160,
+      "maximum": 210
+    },
+    "mana": {
+      "maximum": 100,
+      "regen": 8
+    },
+    "baseResistanceTable": {
+      "fire": -10
+    },
+    "baseDamageTable": {
+      "physical": 7
+    },
+    "attackStrings": [
+      "inferno",
+      "flame wave"
+    ],
+    "animationStrings": {
+      "inferno": "attack_1",
+      "flame wave": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spell scroll",
+        "itemType": "junk",
+        "chance": 0.5
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 80,
+      "maximum": 140
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      }
+    ]
+  },
+  {
+    "name": "adept earth mage (Elite)",
+    "sprite": "wizard_earthen",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 160,
+      "maximum": 205
+    },
+    "mana": {
+      "maximum": 100,
+      "regen": 8
+    },
+    "baseResistanceTable": {
+      "physical": -10
+    },
+    "baseDamageTable": {
+      "physical": 7
+    },
+    "attackStrings": [
+      "earth shatter",
+      "stone fist",
+      "stone skin"
+    ],
+    "animationStrings": {
+      "earth shatter": "attack_1",
+      "stone fist": "attack_2",
+      "stone skin": "idle"
+    },
+    "drops": [
+      {
+        "item": "spell scroll",
+        "itemType": "junk",
+        "chance": 0.5
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 75,
+      "maximum": 130
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      }
+    ]
+  },
+  {
+    "name": "master fire mage (Elite)",
+    "sprite": "wizard_redblack",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 220,
+      "maximum": 290
+    },
+    "mana": {
+      "maximum": 140,
+      "regen": 10
+    },
+    "baseResistanceTable": {
+      "fire": -5
+    },
+    "baseDamageTable": {
+      "physical": 10
+    },
+    "attackStrings": [
+      "meteor swarm",
+      "pyroclasm"
+    ],
+    "animationStrings": {
+      "meteor swarm": "attack_1",
+      "pyroclasm": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "master tome",
+        "itemType": "junk",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 150,
+      "maximum": 280
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.8
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "master air mage (Elite)",
+    "sprite": "wizard_gray",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 210,
+      "maximum": 275
+    },
+    "mana": {
+      "maximum": 140,
+      "regen": 10
+    },
+    "baseResistanceTable": {
+      "lightning": -5
+    },
+    "baseDamageTable": {
+      "physical": 9
+    },
+    "attackStrings": [
+      "thunder storm",
+      "gale hurricane"
+    ],
+    "animationStrings": {
+      "thunder storm": "attack_1",
+      "gale hurricane": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "master tome",
+        "itemType": "junk",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 140,
+      "maximum": 260
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      }
+    ]
+  },
+  {
+    "name": "master water mage (Elite)",
+    "sprite": "wizard_blue",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 210,
+      "maximum": 275
+    },
+    "mana": {
+      "maximum": 140,
+      "regen": 10
+    },
+    "baseResistanceTable": {
+      "cold": -5
+    },
+    "baseDamageTable": {
+      "physical": 9
+    },
+    "attackStrings": [
+      "tsunami",
+      "frozen wave"
+    ],
+    "animationStrings": {
+      "tsunami": "attack_1",
+      "frozen wave": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "master tome",
+        "itemType": "junk",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 140,
+      "maximum": 260
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.7
+      }
+    ]
+  },
+  {
+    "name": "master earth mage (Elite)",
+    "sprite": "wizard_earthen",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 210,
+      "maximum": 270
+    },
+    "mana": {
+      "maximum": 140,
+      "regen": 10
+    },
+    "baseResistanceTable": {
+      "physical": -5
+    },
+    "baseDamageTable": {
+      "physical": 9
+    },
+    "attackStrings": [
+      "tectonic plate",
+      "stone giant",
+      "stone skin"
+    ],
+    "animationStrings": {
+      "tectonic plate": "attack_1",
+      "stone giant": "attack_2",
+      "stone skin": "idle"
+    },
+    "drops": [
+      {
+        "item": "master tome",
+        "itemType": "junk",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 140,
+      "maximum": 260
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.6
+      }
+    ]
+  },
+  {
+    "name": "master earthen monk (Elite)",
+    "sprite": "ground_monk",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 280,
+      "maximum": 360
+    },
+    "mana": {
+      "maximum": 120,
+      "regen": 9
+    },
+    "baseResistanceTable": {
+      "physical": 15,
+      "holy": -10
+    },
+    "baseDamageTable": {
+      "physical": 11
+    },
+    "attackStrings": [
+      "monk kick",
+      "earth punch"
+    ],
+    "animationStrings": {
+      "monk kick": "attack_1",
+      "earth punch": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "master tome",
+        "itemType": "junk",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 160,
+      "maximum": 290
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.6
+      },
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      }
+    ]
+  },
+  {
+    "name": "brood mother (Elite)",
+    "sprite": "spider_default_brood",
+    "beingType": "beast",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 400,
+      "maximum": 520
+    },
+    "mana": {
+      "maximum": 100,
+      "regen": 7
+    },
+    "baseResistanceTable": {
+      "physical": 10,
+      "poison": 30
+    },
+    "baseDamageTable": {
+      "physical": 14
+    },
+    "attackStrings": [
+      "spider web",
+      "venom breath"
+    ],
+    "animationStrings": {
+      "spider web": "attack_1",
+      "venom breath": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "spider silk",
+        "itemType": "ingredient",
+        "chance": 0.8
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 250,
+      "maximum": 450
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.7
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "the hammer (Elite)",
+    "sprite": "gladiator_hammer",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 320,
+      "maximum": 420
+    },
+    "mana": {
+      "maximum": 70,
+      "regen": 5
+    },
+    "baseResistanceTable": {
+      "physical": 15,
+      "holy": -20
+    },
+    "baseDamageTable": {
+      "physical": 13
+    },
+    "attackStrings": [
+      "hammer swing",
+      "ground slam"
+    ],
+    "animationStrings": {
+      "hammer swing": "attack_1",
+      "ground slam": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "gold coin",
+        "itemType": "junk",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 180,
+      "maximum": 320
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.7
+      }
+    ]
+  },
+  {
+    "name": "the deadeye (Elite)",
+    "sprite": "gladiator_archer",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 260,
+      "maximum": 340
+    },
+    "mana": {
+      "maximum": 80,
+      "regen": 6
+    },
+    "baseResistanceTable": {
+      "physical": 10,
+      "holy": -25
+    },
+    "baseDamageTable": {
+      "physical": 11
+    },
+    "attackStrings": [
+      "shotgun blast",
+      "rapid fire"
+    ],
+    "animationStrings": {
+      "shotgun blast": "attack_1",
+      "rapid fire": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "gold coin",
+        "itemType": "junk",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 160,
+      "maximum": 280
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      }
+    ]
+  },
+  {
+    "name": "the spear (Elite)",
+    "sprite": "gladiator_spear",
+    "beingType": "human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 280,
+      "maximum": 360
+    },
+    "mana": {
+      "maximum": 75,
+      "regen": 5
+    },
+    "baseResistanceTable": {
+      "physical": 10,
+      "holy": -20
+    },
+    "baseDamageTable": {
+      "physical": 12
+    },
+    "attackStrings": [
+      "spear thrust",
+      "spin attack"
+    ],
+    "animationStrings": {
+      "spear thrust": "attack_1",
+      "spin attack": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "gold coin",
+        "itemType": "junk",
+        "chance": 0.4
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 170,
+      "maximum": 300
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.5
+      }
+    ]
+  },
+  {
+    "name": "samurai old",
+    "sprite": "samurai_old",
+    "beingType": "human",
+    "sanity": 75,
+    "healthRange": {
+      "minimum": 280,
+      "maximum": 360
+    },
+    "mana": {
+      "maximum": 80,
+      "regen": 12
+    },
+    "baseResistanceTable": {
+      "physical": 20,
+      "holy": 5,
+      "fire": -10
+    },
+    "baseDamageTable": {
+      "physical": 55,
+      "holy": 15
+    },
+    "attackStrings": [
+      "iaijutsu",
+      "walking strike",
+      "resolve",
+      "blade flurry"
+    ],
+    "animationStrings": {
+      "iaijutsu": "attack_1",
+      "walking strike": "attack_2",
+      "resolve": "idle",
+      "blade flurry": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "gold coin",
+        "itemType": "junk",
+        "chance": 0.5
+      },
+      {
+        "item": "iron sand",
+        "itemType": "ingredient",
+        "chance": 0.3
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 200,
+      "maximum": 350
+    }
+  },
+  {
+    "name": "samurai old (Elite)",
+    "sprite": "samurai_old",
+    "beingType": "human",
+    "sanity": 100,
+    "healthRange": {
+      "minimum": 600,
+      "maximum": 800
+    },
+    "mana": {
+      "maximum": 120,
+      "regen": 18
+    },
+    "baseResistanceTable": {
+      "physical": 35,
+      "holy": 15,
+      "fire": -15,
+      "lightning": 10
+    },
+    "baseDamageTable": {
+      "physical": 80,
+      "holy": 30
+    },
+    "attackStrings": [
+      "iaijutsu",
+      "walking strike",
+      "resolve",
+      "blade flurry"
+    ],
+    "animationStrings": {
+      "iaijutsu": "attack_1",
+      "walking strike": "attack_2",
+      "resolve": "attack_3",
+      "blade flurry": "attack_3"
+    },
+    "drops": [
+      {
+        "item": "iron sand",
+        "itemType": "ingredient",
+        "chance": 0.6
+      },
+      {
+        "item": "old katana",
+        "itemType": "melee",
+        "chance": 0.2
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 400,
+      "maximum": 650
+    },
+    "phases": [
+      {
+        "triggerHealth": 50,
+        "health": 180,
+        "sprite": "samurai_old",
+        "dialogue": {
+          "1": "I WILL NOT FALL!"
+        },
+        "baseResistanceTable": {
+          "physical": 50,
+          "holy": 25,
+          "fire": -25,
+          "lightning": 20
+        },
+        "baseDamageTable": {
+          "physical": 120,
+          "holy": 45
+        },
+        "attackStrings": [
+          "resolve",
+          "blade flurry",
+          "iaijutsu"
+        ],
+        "animationStrings": {
+          "resolve": "attack_3",
+          "blade flurry": "attack_3",
+          "iaijutsu": "attack_1"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 1.7
+          },
+          {
+            "type": "cursed",
+            "sanityDrain": true
+          }
+        ]
+      },
+      {
+        "triggerHealth": 15,
+        "health": 80,
+        "sprite": "samurai_old",
+        "dialogue": {
+          "1": "FOR THE CLAN!"
+        },
+        "baseResistanceTable": {
+          "physical": 60,
+          "holy": 35,
+          "fire": -35,
+          "lightning": 30
+        },
+        "baseDamageTable": {
+          "physical": 170,
+          "holy": 60
+        },
+        "attackStrings": [
+          "blade flurry",
+          "resolve",
+          "final cut"
+        ],
+        "animationStrings": {
+          "blade flurry": "attack_3",
+          "resolve": "attack_3",
+          "final cut": "attack_4"
+        },
+        "affixes": [
+          {
+            "type": "furious",
+            "damageMult": 2.3
+          },
+          {
+            "type": "unstoppable",
+            "armorReduction": 0.8
+          }
+        ]
+      }
+    ],
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.8
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "skeleton mage (Elite)",
+    "sprite": "skeleton_mage",
+    "beingType": "undead",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 80,
+      "maximum": 120
+    },
+    "mana": {
+      "maximum": 80,
+      "regen": 8
+    },
+    "baseResistanceTable": {
+      "physical": 20,
+      "poison": 40,
+      "cold": -10,
+      "holy": -60
+    },
+    "baseDamageTable": {
+      "magic": 10
+    },
+    "attackStrings": [
+      "dark bolt",
+      "soul drain"
+    ],
+    "animationStrings": {
+      "dark bolt": "attack_1",
+      "soul drain": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "bone",
+        "itemType": "ingredient",
+        "chance": 0.6
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 40,
+      "maximum": 70
+    },
+    "armorValue": 10,
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.5
+      },
+      {
+        "type": "cursed",
+        "sanityDrain": true
+      }
+    ]
+  },
+  {
+    "name": "kobold (Elite)",
+    "sprite": "kobold",
+    "beingType": "demi-human",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 120,
+      "maximum": 180
+    },
+    "mana": {
+      "maximum": 80,
+      "regen": 8
+    },
+    "baseResistanceTable": {
+      "lightning": 25,
+      "cold": -15,
+      "fire": -15
+    },
+    "baseDamageTable": {
+      "physical": 10,
+      "lightning": 10
+    },
+    "attackStrings": [
+      "stab",
+      "cleave",
+      "charged pierce"
+    ],
+    "animationStrings": {
+      "stab": "attack_1",
+      "cleave": "attack_2",
+      "charged pierce": "attack_4"
+    },
+    "drops": [
+      {
+        "item": "bone",
+        "itemType": "ingredient",
+        "chance": 0.6
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 80,
+      "maximum": 120
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      }
+    ]
+  },
+  {
+    "name": "warg (Elite)",
+    "sprite": "wolf_black",
+    "beingType": "beast",
+    "sanity": null,
+    "healthRange": {
+      "minimum": 120,
+      "maximum": 180
+    },
+    "mana": {
+      "maximum": 80,
+      "regen": 8
+    },
+    "baseResistanceTable": {
+      "physical": 10,
+      "cold": 15,
+      "fire": -15
+    },
+    "baseDamageTable": {
+      "physical": 22
+    },
+    "attackStrings": [
+      "bite",
+      "claw"
+    ],
+    "animationStrings": {
+      "bite": "attack_1",
+      "claw": "attack_2"
+    },
+    "drops": [
+      {
+        "item": "patch of hair",
+        "itemType": "junk",
+        "chance": 0.7
+      },
+      {
+        "item": "bone",
+        "itemType": "ingredient",
+        "chance": 0.5
+      }
+    ],
+    "goldDropRange": {
+      "minimum": 80,
+      "maximum": 120
+    },
+    "isElite": true,
+    "affixes": [
+      {
+        "type": "furious",
+        "damageMult": 1.6
+      },
+      {
+        "type": "unstoppable",
+        "armorReduction": 0.5
+      }
+    ]
   }
 ]
-

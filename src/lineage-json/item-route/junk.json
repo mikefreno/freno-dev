@@ -5,14 +5,93 @@
     "baseValue": 5
   },
   {
+    "name": "patch of hair",
+    "icon": "Patch_Of_Hair",
+    "baseValue": 5
+  },
+  {
+    "name": "flesh shard",
+    "icon": "Flesh_Shard",
+    "baseValue": 10
+  },
+  {
+    "name": "goblin ear",
+    "icon": "Goblin_Ear",
+    "baseValue": 10
+  },
+  {
+    "name": "spider claw",
+    "icon": "Spider_Claw",
+    "baseValue": 10
+  },
+  {
+    "name": "brood egg",
+    "icon": "Brood_Egg",
+    "baseValue": 15
+  },
+  {
+    "name": "giant spider claw",
+    "icon": "Giant_Spider_Claw",
+    "baseValue": 15
+  },
+  {
+    "name": "bandit coin",
+    "icon": "Bandit_Coin",
+    "baseValue": 20
+  },
+  {
+    "name": "harpy feather",
+    "icon": "Harpy_Feather",
+    "baseValue": 20
+  },
+  {
     "name": "vampiric tooth",
     "icon": "Fang",
     "baseValue": 25
   },
   {
+    "name": "spell scroll",
+    "icon": "Spell_Scroll",
+    "baseValue": 25
+  },
+  {
+    "name": "bone amulet",
+    "icon": "Bone_Amulet",
+    "baseValue": 25
+  },
+  {
+    "name": "mimic scale",
+    "icon": "Mimic_Scale",
+    "baseValue": 30
+  },
+  {
+    "name": "legion shard",
+    "icon": "Legion_Shard",
+    "baseValue": 35
+  },
+  {
     "name": "chunk of flesh",
     "icon": "Chunk_of_Flesh",
     "baseValue": 40
+  },
+  {
+    "name": "gold coin",
+    "icon": "Gold_Coin",
+    "baseValue": 40
+  },
+  {
+    "name": "centaur hide",
+    "icon": "Centaur_Hide",
+    "baseValue": 40
+  },
+  {
+    "name": "gladiator token",
+    "icon": "Gladiator_Token",
+    "baseValue": 40
+  },
+  {
+    "name": "master tome",
+    "icon": "Master_Tome",
+    "baseValue": 200
   }
 ]
-

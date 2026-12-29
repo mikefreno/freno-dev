@@ -123,10 +123,10 @@
       "health damage"
     ],
     "effectStyle": [
-      "flat"
+      "percentage"
     ],
     "effectAmount": [
-      10
+      0.01
     ],
     "icon": "split_heart"
   }

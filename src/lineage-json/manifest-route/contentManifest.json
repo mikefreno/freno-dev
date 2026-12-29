@@ -1,0 +1,66 @@
+{
+  "_comment": "Single source of truth for the version of each overridable JSON file shipped in this app bundle. Versions are ISO date strings (YYYY-MM-DD). The client only applies a server-fetched override when the server reports a strictly newer version than both the bundled version and the locally-cached version. When the app bundle is updated and a file's bundled version here is newer than what's cached, the cached override is discarded and the bundled content is used. To force a content refresh in a new app build, bump the affected file's date here.",
+  "_comment_2": "Files NOT listed here are treated as 'always apply server override if present' (backward-compatible with unversioned server responses). All files below should ALSO appear in ORIGINAL_JSON in SingletonSource.ts.",
+  "attack-route": {
+    "mageBooks": "2026-07-05",
+    "mageSpells": "2026-07-05",
+    "necroBooks": "2026-10-13",
+    "necroSpells": "2026-07-05",
+    "paladinBooks": "2026-10-13",
+    "paladinSpells": "2026-07-05",
+    "playerAttacks": "2026-07-05",
+    "rangerBooks": "2026-10-13",
+    "rangerSpells": "2026-07-05",
+    "summons": "2026-07-05"
+  },
+  "conditions-route": {
+    "conditions": "2026-10-13",
+    "debilitations": "2026-10-08",
+    "sanityDebuffs": "2026-07-05"
+  },
+  "dungeon-route": {
+    "dungeons": "2026-10-07",
+    "specialEncounters": "2026-12-28"
+  },
+  "enemy-route": {
+    "bosses": "2026-10-30",
+    "enemy": "2026-10-30",
+    "enemyAttacks": "2026-12-28"
+  },
+  "item-route": {
+    "arrows": "2026-10-13",
+    "artifacts": "2026-07-05",
+    "bodyArmor": "2026-10-13",
+    "bows": "2026-10-13",
+    "foci": "2026-10-13",
+    "hats": "2026-10-13",
+    "helmets": "2026-10-13",
+    "ingredients": "2026-10-30",
+    "junk": "2026-10-30",
+    "melee": "2026-10-30",
+    "poison": "2026-10-13",
+    "potions": "2026-07-05",
+    "robes": "2026-10-13",
+    "shields": "2026-10-13",
+    "staves": "2026-07-05",
+    "storyItems": "2026-10-13",
+    "wands": "2026-10-13",
+    "prefix": "2026-07-05",
+    "suffix": "2026-07-05"
+  },
+  "misc-route": {
+    "activities": "2026-07-09",
+    "healthOptions": "2026-07-05",
+    "investments": "2026-07-05",
+    "jobs": "2026-07-05",
+    "manaOptions": "2026-07-05",
+    "otherOptions": "2026-07-05",
+    "sanityOptions": "2026-07-05",
+    "pvpRewards": "2026-07-05"
+  },
+  "quest-event-route": {
+    "questTemplates": "2026-07-09",
+    "childhoodEvents": "2026-07-05",
+    "overworldEvents": "2026-07-09"
+  }
+}

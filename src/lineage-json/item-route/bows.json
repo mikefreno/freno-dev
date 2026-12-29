@@ -20,7 +20,7 @@
       "shoot",
       "rapid shot"
     ],
-    "icon": "Bow",
+    "icon": "Recurve_Bow",
     "stats": {
       "physicalDamage": 7.5
     },
@@ -52,7 +52,7 @@
       "shoot",
       "poison shot"
     ],
-    "icon": "Bow",
+    "icon": "Serpent_Bow",
     "stats": {
       "physicalDamage": 12.5
     },
@@ -85,7 +85,7 @@
       "shoot",
       "poison shot"
     ],
-    "icon": "Great_Bow",
+    "icon": "Serpent_Bow",
     "stats": {
       "physicalDamage": 22
     },
@@ -134,7 +134,7 @@
       "shoot",
       "overdraw"
     ],
-    "icon": "Great_Bow",
+    "icon": "Hunter_Of_Bael",
     "stats": {
       "physicalDamage": 32
     },
